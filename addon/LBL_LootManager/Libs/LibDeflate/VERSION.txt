@@ -1,0 +1,4 @@
+LibDeflate 1.0.2-release
+https://github.com/SafeteeWoW/LibDeflate
+commit afc3b78d12fb3bcfa6b21e5332031ad3d7572e19
+zlib licence (LICENSE.txt). Unmodified.

@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Skeletor-gh/LBL_LootManager/schema/export.schema.json",
+  "title": "LBL Loot Manager export (kind E), version 1",
+  "description": "Written by the addon; read by the Windows app. See docs/FORMAT.md section 4.",
+  "type": "object",
+  "required": ["v", "kind", "seq", "ackedSeq", "addon", "createdAt", "lootMaster", "guild", "settings", "sessions"],
+  "properties": {
+    "v": {"const": 1},
+    "kind": {"const": "export"},
+    "seq": {"type": "integer", "minimum": 1},
+    "ackedSeq": {"type": ["integer", "null"], "minimum": 0},
+    "addon": {"type": "string", "description": "Addon version that wrote it"},
+    "createdAt": {"$ref": "#/$defs/time"},
+    "lootMaster": {
+      "type": "object",
+      "required": ["character"],
+      "properties": {"character": {"$ref": "#/$defs/name"}}
+    },
+    "guild": {
+      "type": "object",
+      "required": ["name", "ranks", "roster"],
+      "properties": {
+        "name": {"type": "string"},
+        "ranks": {"type": "array", "items": {"type": "string"}, "description": "Index 0 is the Guild Master"},
+        "roster": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "class", "level", "rank"],
+            "properties": {
+              "name": {"$ref": "#/$defs/name"},
+              "class": {"$ref": "#/$defs/class"},
+              "level": {"type": "integer", "minimum": 1},
+              "rank": {"type": "integer", "minimum": 0}
+            }
+          }
+        }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "pugPriority": {"enum": ["after-guild-ms", "equal", "os-only"]},
+        "excludeBoE": {"type": "boolean"},
+        "announceChannel": {"enum": ["RAID", "RAID_WARNING"]},
+        "tieChannel": {"enum": ["RAID", "RAID_WARNING"]}
+      }
+    },
+    "sessions": {"type": "array", "items": {"$ref": "#/$defs/session"}}
+  },
+  "$defs": {
+    "time": {"type": "integer", "minimum": 0, "description": "Unix seconds"},
+    "name": {"type": "string", "minLength": 2, "maxLength": 12},
+    "class": {"enum": ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]},
+    "item": {
+      "type": "object",
+      "required": ["id", "name", "quality"],
+      "properties": {
+        "id": {"type": "integer", "minimum": 1},
+        "name": {"type": "string"},
+        "quality": {"type": "integer", "minimum": 0, "maximum": 7},
+        "boe": {"type": "boolean"}
+      }
+    },
+    "member": {
+      "type": "object",
+      "required": ["name", "class", "level", "rank"],
+      "properties": {
+        "name": {"$ref": "#/$defs/name"},
+        "class": {"$ref": "#/$defs/class"},
+        "level": {"type": "integer"},
+        "rank": {"type": ["integer", "null"], "description": "Guild rank index; null = not in the guild (PUG)"}
+      }
+    },
+    "session": {
+      "type": "object",
+      "required": ["id", "instance", "start", "end", "snapshots", "encounters", "events"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^s[0-9]+$", "description": "s + start time"},
+        "instance": {"type": "string"},
+        "instanceId": {"type": "integer"},
+        "start": {"$ref": "#/$defs/time"},
+        "end": {"anyOf": [{"$ref": "#/$defs/time"}, {"type": "null"}]},
+        "snapshots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["t", "reason", "members"],
+            "properties": {
+              "t": {"$ref": "#/$defs/time"},
+              "reason": {"enum": ["start", "kill", "end"]},
+              "encounter": {"type": ["integer", "null"]},
+              "members": {"type": "array", "items": {"$ref": "#/$defs/member"}}
+            }
+          }
+        },
+        "encounters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "attempts"],
+            "properties": {
+              "id": {"type": "integer"},
+              "name": {"type": "string"},
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["start", "end", "success"],
+                  "properties": {
+                    "start": {"$ref": "#/$defs/time"},
+                    "end": {"$ref": "#/$defs/time"},
+                    "success": {"type": "boolean"}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "events": {"type": "array", "items": {"$ref": "#/$defs/event"}}
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": ["id", "t", "type"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^s[0-9]+:[0-9]+$"},
+        "t": {"$ref": "#/$defs/time"},
+        "type": {"enum": ["roll_open", "roll", "tie", "roll_close", "award", "unclaimed", "undo", "delivered", "excluded", "spec_override"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"type": {"const": "roll_open"}}}, "then": {"required": ["rollId", "item"], "properties": {"rollId": {"type": "string"}, "item": {"$ref": "#/$defs/item"}, "encounter": {"type": ["integer", "null"]}}}},
+        {"if": {"properties": {"type": {"const": "roll"}}}, "then": {"required": ["rollId", "character", "max", "value", "flag"], "properties": {"rollId": {"type": "string"}, "character": {"$ref": "#/$defs/name"}, "max": {"type": "integer"}, "value": {"type": "integer"}, "flag": {"enum": [null, "duplicate", "range", "not-in-raid", "class", "role", "tie-only"]}}}},
+        {"if": {"properties": {"type": {"const": "tie"}}}, "then": {"required": ["rollId", "round", "characters"], "properties": {"rollId": {"type": "string"}, "round": {"type": "integer", "minimum": 1}, "characters": {"type": "array", "items": {"$ref": "#/$defs/name"}, "minItems": 2}}}},
+        {"if": {"properties": {"type": {"const": "roll_close"}}}, "then": {"required": ["rollId"]}},
+        {"if": {"properties": {"type": {"const": "award"}}}, "then": {"required": ["rollId", "item", "character", "player", "pug", "tier", "roll", "plusBefore", "plusAfter"], "properties": {"rollId": {"type": ["string", "null"]}, "item": {"$ref": "#/$defs/item"}, "character": {"$ref": "#/$defs/name"}, "player": {"type": ["string", "null"]}, "pug": {"type": "boolean"}, "tier": {"enum": ["guild-ms", "pug-ms", "os", "excluded"]}, "roll": {"type": ["integer", "null"]}, "plusBefore": {"type": "integer"}, "plusAfter": {"type": "integer"}}}},
+        {"if": {"properties": {"type": {"const": "unclaimed"}}}, "then": {"required": ["rollId", "item"]}},
+        {"if": {"properties": {"type": {"const": "undo"}}}, "then": {"required": ["awardId"], "properties": {"awardId": {"type": "string"}}}},
+        {"if": {"properties": {"type": {"const": "delivered"}}}, "then": {"required": ["awardId", "via", "to"], "properties": {"awardId": {"type": "string"}, "via": {"enum": ["master-loot", "trade"]}, "to": {"$ref": "#/$defs/name"}}}},
+        {"if": {"properties": {"type": {"const": "excluded"}}}, "then": {"required": ["item", "reason"], "properties": {"item": {"$ref": "#/$defs/item"}, "reason": {"enum": ["quality", "list", "boe"]}}}},
+        {"if": {"properties": {"type": {"const": "spec_override"}}}, "then": {"required": ["character", "spec", "role"], "properties": {"character": {"$ref": "#/$defs/name"}, "spec": {"type": "string"}, "role": {"enum": ["tank", "healer", "dps"]}}}}
+      ]
+    }
+  }
+}

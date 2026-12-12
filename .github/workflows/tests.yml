@@ -1,0 +1,23 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q lua5.3
+          pip install jsonschema==4.26.0
+      - name: Codec
+        run: python3 tests/test_codec.py
+      - name: Schemas
+        run: python3 tests/test_schemas.py

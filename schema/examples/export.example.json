@@ -1,0 +1,218 @@
+{
+ "v": 1,
+ "kind": "export",
+ "seq": 15,
+ "ackedSeq": 14,
+ "addon": "0.1.0",
+ "createdAt": 1765408200,
+ "lootMaster": {
+  "character": "Brannoc"
+ },
+ "guild": {
+  "name": "Low Battery Lounge",
+  "ranks": [
+   "Guild Master",
+   "Officer",
+   "Raider",
+   "Member",
+   "Trial"
+  ],
+  "roster": [
+   {
+    "name": "Brannoc",
+    "class": "PALADIN",
+    "level": 60,
+    "rank": 0
+   },
+   {
+    "name": "Thrumgar",
+    "class": "WARRIOR",
+    "level": 60,
+    "rank": 1
+   },
+   {
+    "name": "Lysandre",
+    "class": "HUNTER",
+    "level": 60,
+    "rank": 2
+   },
+   {
+    "name": "Copperfin",
+    "class": "HUNTER",
+    "level": 58,
+    "rank": 4
+   }
+  ]
+ },
+ "settings": {
+  "pugPriority": "after-guild-ms",
+  "excludeBoE": false,
+  "announceChannel": "RAID_WARNING",
+  "tieChannel": "RAID_WARNING"
+ },
+ "sessions": [
+  {
+   "id": "s1765396800",
+   "instance": "Molten Core",
+   "instanceId": 409,
+   "start": 1765396800,
+   "end": 1765407600,
+   "snapshots": [
+    {
+     "t": 1765396800,
+     "reason": "start",
+     "encounter": null,
+     "members": [
+      {
+       "name": "Brannoc",
+       "class": "PALADIN",
+       "level": 60,
+       "rank": 0
+      },
+      {
+       "name": "Thrumgar",
+       "class": "WARRIOR",
+       "level": 60,
+       "rank": 1
+      },
+      {
+       "name": "Lysandre",
+       "class": "HUNTER",
+       "level": 60,
+       "rank": 2
+      },
+      {
+       "name": "Zelnar",
+       "class": "HUNTER",
+       "level": 60,
+       "rank": null
+      }
+     ]
+    }
+   ],
+   "encounters": [
+    {
+     "id": 663,
+     "name": "Lucifron",
+     "attempts": [
+      {
+       "start": 1765397400,
+       "end": 1765397580,
+       "success": false
+      },
+      {
+       "start": 1765398000,
+       "end": 1765398180,
+       "success": true
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "id": "s1765396800:1",
+     "t": 1765398200,
+     "type": "roll_open",
+     "rollId": "r1",
+     "item": {
+      "id": 18870,
+      "name": "Striker's Mark",
+      "quality": 4
+     },
+     "encounter": 663
+    },
+    {
+     "id": "s1765396800:2",
+     "t": 1765398210,
+     "type": "roll",
+     "rollId": "r1",
+     "character": "Lysandre",
+     "max": 100,
+     "value": 61,
+     "flag": null
+    },
+    {
+     "id": "s1765396800:3",
+     "t": 1765398212,
+     "type": "roll",
+     "rollId": "r1",
+     "character": "Zelnar",
+     "max": 100,
+     "value": 97,
+     "flag": null
+    },
+    {
+     "id": "s1765396800:4",
+     "t": 1765398215,
+     "type": "roll",
+     "rollId": "r1",
+     "character": "Thrumgar",
+     "max": 99,
+     "value": 40,
+     "flag": null
+    },
+    {
+     "id": "s1765396800:5",
+     "t": 1765398218,
+     "type": "roll",
+     "rollId": "r1",
+     "character": "Lysandre",
+     "max": 100,
+     "value": 88,
+     "flag": "duplicate"
+    },
+    {
+     "id": "s1765396800:6",
+     "t": 1765398230,
+     "type": "roll_close",
+     "rollId": "r1"
+    },
+    {
+     "id": "s1765396800:7",
+     "t": 1765398230,
+     "type": "award",
+     "rollId": "r1",
+     "item": {
+      "id": 18870,
+      "name": "Striker's Mark",
+      "quality": 4
+     },
+     "character": "Lysandre",
+     "player": "p9",
+     "pug": false,
+     "tier": "guild-ms",
+     "roll": 61,
+     "plusBefore": 2,
+     "plusAfter": 3
+    },
+    {
+     "id": "s1765396800:8",
+     "t": 1765398260,
+     "type": "delivered",
+     "awardId": "s1765396800:7",
+     "via": "master-loot",
+     "to": "Lysandre"
+    },
+    {
+     "id": "s1765396800:9",
+     "t": 1765399800,
+     "type": "excluded",
+     "item": {
+      "id": 17204,
+      "name": "Eye of Sulfuras",
+      "quality": 5
+     },
+     "reason": "quality"
+    },
+    {
+     "id": "s1765396800:10",
+     "t": 1765399900,
+     "type": "spec_override",
+     "character": "Thrumgar",
+     "spec": "Fury",
+     "role": "dps"
+    }
+   ]
+  }
+ ]
+}

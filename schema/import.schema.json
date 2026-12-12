@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Skeletor-gh/LBL_LootManager/schema/import.schema.json",
+  "title": "LBL Loot Manager import (kind I), version 1",
+  "description": "Written by the Windows app; applied by the addon at once. See docs/FORMAT.md section 5.",
+  "type": "object",
+  "required": ["v", "kind", "ackedSeq", "createdAt", "players", "characters", "plusBase", "excluded"],
+  "properties": {
+    "v": {"const": 1},
+    "kind": {"const": "import"},
+    "ackedSeq": {"type": "integer", "minimum": 0, "description": "Newest export the app has taken in"},
+    "createdAt": {"type": "integer", "minimum": 0},
+    "players": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "discord"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^p[0-9]+$"},
+          "discord": {"type": "string", "minLength": 2, "maxLength": 32}
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "player", "class", "mainSpec", "offSpecs"],
+        "properties": {
+          "name": {"type": "string", "minLength": 2, "maxLength": 12},
+          "player": {"type": "string", "pattern": "^p[0-9]+$"},
+          "class": {"enum": ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]},
+          "mainSpec": {"$ref": "#/$defs/spec"},
+          "offSpecs": {"type": "array", "items": {"$ref": "#/$defs/spec"}}
+        }
+      }
+    },
+    "plusBase": {
+      "type": "object",
+      "description": "+1 per player ID, or char:<name> for an unlinked guild character, as of ackedSeq",
+      "patternProperties": {"^(p[0-9]+|char:.{2,12})$": {"type": "integer", "minimum": 0}},
+      "additionalProperties": false
+    },
+    "excluded": {"type": "array", "items": {"type": "integer", "minimum": 1}}
+  },
+  "$defs": {
+    "spec": {
+      "type": "object",
+      "required": ["spec", "role"],
+      "properties": {
+        "spec": {"type": "string"},
+        "role": {"enum": ["tank", "healer", "dps"]}
+      }
+    }
+  }
+}

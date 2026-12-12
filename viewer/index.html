@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low Battery Lounge loot ledger</title>
+<meta name="claude:search" content="A guild loot ledger for a World of Warcraft raiding guild using a main spec over off spec plus-one system. The home view lists every member's current plus-one count, wins and attendance; each raid night lists cleared bosses with attempts, the items that dropped, who won them and how the plus-ones changed, and who attended. Warm tavern styling in walnut, gold and navy, like a lounge's ledger book or a DKP standings page.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a cosy guild lounge keeping honest books; warm, plain, fair.
+   IDEA: the lounge's loot ledger: a walnut-bound book on the bar, gold-leaf headings.
+   PICTURE: the standings ledger itself, under the crest; raid nights as pages of the book.
+   COLOUR and TYPE: walnut dominant, gold leaf accent, Alliance navy support, ivy for "in line"; Grenze Gotisch titles from the crest lettering, Alegreya Sans text.
+   LAYOUT: walnut header band with crest and tabs; one wide ledger column; raid pages with a date strip. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f5eddc,#1a110b);--page:light-dark(#fffaf0,#24170e);--ink:light-dark(#2b1a0e,#f1e4c8);--soft:light-dark(#6e5640,#b9a284);
+--line:light-dark(#e3d4b6,#3d2a1b);--wal:#3a2414;--gold:light-dark(#a8741f,#e0b25a);--leaf:#e0b25a;--navy:light-dark(#1f2d5c,#8fa6e6);--ivy:light-dark(#3f6b2e,#8dc271);--epic:light-dark(#7a2fb8,#c08cf0);--legend:light-dark(#b8580a,#ff9a3c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch",Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(4vw,14px)}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--wal) linear-gradient(180deg,#4a2e18,#2e1c0f);color:#f6e7c6;border-bottom:3px solid var(--leaf)}
+.top .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding-block:16px 0}
+.crest{width:104px;height:104px;margin-bottom:-28px;filter:drop-shadow(0 6px 10px #0008);position:relative;z-index:2}
+.top h1{font-size:clamp(30px,4.5vw,46px);color:#f3cf7e}
+.top p{margin:2px 0 0;color:#d9c39b;font-size:15px}
+nav.tabs{grid-column:2;display:flex;gap:4px;flex-wrap:wrap;margin-top:10px}
+nav.tabs a{color:#f1dfba;text-decoration:none;padding:10px 16px 9px;border-radius:10px 10px 0 0;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+nav.tabs a:focus-visible{outline:3px solid var(--leaf);outline-offset:-3px}
+@media(max-width:600px){.crest{width:72px;height:72px;margin-bottom:0}.top .wrap{grid-template-columns:auto minmax(0,1fr)}nav.tabs{grid-column:1/-1}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <img class="crest" src="crest.webp" alt="Low Battery Lounge crest: a steaming teacup with the Alliance lion on a wooden sign wreathed in ivy">
+    <div>
+      <h1>Low Battery Lounge</h1>
+      <p>Loot ledger · Main spec over off spec, +1 · <span id="updated"></span></p>
+    </div>
+    <nav class="tabs" aria-label="Views">
+      <a href="#standings" id="tab-standings">Standings</a>
+      <a href="#raids" id="tab-raids">Raid nights</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+main{padding-block:34px 40px}
+.sample{font-size:13px;color:var(--soft);margin:0 0 14px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 22px}
+.fig{background:var(--page);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fig b{display:block;font:700 clamp(24px,3vw,32px)/1.1 "Grenze Gotisch",serif;color:var(--gold)}
+.fig span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.bar input{flex:1 1 220px;min-height:44px;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--page)}
+.chip{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--page);cursor:pointer;font-weight:500}
+.chip[aria-pressed=true]{background:var(--wal);color:#f6e7c6;border-color:var(--wal)}
+.chip:focus-visible,.bar input:focus-visible,summary:focus-visible,.rowbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ledger{width:100%;border-collapse:collapse;background:var(--page);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ledger th{font-size:13px;font-weight:700;color:var(--soft);text-align:left;padding:10px 12px;border-bottom:2px solid var(--line);white-space:nowrap}
+.ledger th button{all:unset;cursor:pointer}.ledger th button:focus-visible{outline:2px solid var(--gold)}
+.ledger td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.ledger tr.grp td{background:light-dark(#efe3c9,#2d1e12);font-weight:700;font-size:14px;color:var(--soft);padding-block:6px}
+.ledger tr.grp.first td{color:var(--ivy)}
+.who{font-weight:700}.rk{font-size:13px;color:var(--soft);font-weight:400;margin-left:6px}
+.cls{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;box-shadow:0 0 0 1px #0004;vertical-align:1px}
+.pips{display:inline-flex;gap:3px;vertical-align:middle;margin-right:6px}.pips i{width:9px;height:9px;border-radius:2px;background:var(--gold)}
+.plus{font-weight:700}
+.rowbtn{all:unset;cursor:pointer;display:block}
+.hist{list-style:none;margin:6px 0 2px;padding:0;font-size:14px}.hist li{padding:2px 0;color:var(--soft)}
+.hist a{color:var(--navy)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack tr.grp{padding:0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.5em;white-space:normal;color:var(--soft);font-size:13px}.stack tr.grp td{padding-inline-start:12px}.stack tr.grp td::before{content:none}.stack td:empty{display:none}.stack .num{text-align:start}}
+</style>
+<main class="wrap">
+<section id="v-standings" hidden>
+  <h2 style="font-size:clamp(32px,4vw,44px)">Standings</h2>
+  <p class="sample">Sample data for the prototype: invented players and raids. Fewest +1 rolls first on main spec.</p>
+  <div class="figs" id="figs"></div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Find a player or character" aria-label="Find a player or character">
+    <div class="bar" id="roles" style="margin:0"></div>
+  </div>
+  <table class="ledger stack" id="tally"></table>
+</section>
+
+<style>
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px}
+.strip a{flex:none;scroll-snap-align:start;text-decoration:none;color:inherit;background:var(--page);border:1px solid var(--line);border-radius:12px;padding:8px 14px;min-width:132px}
+.strip a b{display:block;font-size:15px}.strip a span{font-size:13px;color:var(--soft)}
+.strip a[aria-current=true]{background:var(--wal);color:#f6e7c6;border-color:var(--wal)}.strip a[aria-current=true] span{color:#d9c39b}
+.stripnav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:6px 0}
+.stripnav button{min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--page);cursor:pointer;font-weight:700}
+.stripnav button:disabled{opacity:.4;cursor:default}
+.night{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:22px;margin-top:14px}
+@media(max-width:860px){.night{grid-template-columns:minmax(0,1fr)}}
+.nhead{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:baseline}
+.nhead h2{font-size:clamp(30px,4vw,44px);flex-basis:100%}
+.stat b{font-size:20px;font-variant-numeric:tabular-nums}.stat span{color:var(--soft);font-size:14px;margin-left:4px}
+.boss{background:var(--page);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.boss header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;padding:10px 14px;border-bottom:1px solid var(--line);background:light-dark(#f3e7cd,#2b1c10)}
+.boss h3{font-size:24px}
+.boss small{color:var(--soft);font-size:14px;white-space:nowrap}
+.drop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:4px 14px;padding:9px 14px;border-top:1px solid var(--line);align-items:baseline}
+.drop:first-of-type{border-top:0}
+.it{font-weight:700;color:var(--epic)}.it.q5{color:var(--legend)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;margin-right:6px}
+.tag.MS{background:var(--navy);color:var(--page)}.tag.EX{background:var(--legend);color:var(--page)}.tag.PUG{border:1px solid var(--ivy);color:var(--ivy)}.tag.OS{border:1px solid var(--navy);color:var(--navy)}.tag.DE{border:1px dashed var(--soft);color:var(--soft)}
+.chg{white-space:nowrap;color:var(--soft);font-size:14px}.chg b{color:var(--gold)}
+@media(max-width:600px){.drop{grid-template-columns:minmax(0,1fr)}}
+.att{background:var(--page);border:1px solid var(--line);border-radius:12px;padding:6px 14px 12px}
+.att h3{font-size:24px;margin:8px 0 2px}
+.att h4{margin:12px 0 2px;font-size:14px;color:var(--soft)}
+.att ul{list-style:none;margin:0;padding:0}.att li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px dotted var(--line);font-size:15px}
+.att li span:last-child{color:var(--soft);text-align:right}
+</style>
+<section id="v-raids" hidden>
+  <div class="stripnav">
+    <button id="prev" aria-label="Earlier raid">‹</button>
+    <div class="strip" id="strip" style="flex:1"></div>
+    <button id="next" aria-label="Later raid">›</button>
+  </div>
+  <p class="sample">Sample data for the prototype: invented players and raids.</p>
+  <div class="night" id="night"></div>
+</section>
+
+<style>
+details.paste{margin-top:34px;background:var(--page);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+details.paste summary{cursor:pointer;font-weight:700;min-height:32px}
+details.paste textarea{width:100%;min-height:140px;font:14px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg)}
+details.paste button{min-height:44px;padding:0 18px;border-radius:10px;border:0;background:var(--wal);color:#f6e7c6;font-weight:700;cursor:pointer;margin-top:8px}
+#msg{margin-left:10px;color:var(--soft)}
+footer{color:var(--soft);font-size:14px;padding:0 0 40px}
+</style>
+<details class="paste">
+  <summary>Preview an export on this screen</summary>
+  <p style="margin:6px 0">Paste a JSON export from the addon or the app to check it here. Only your screen changes; the shared ledger changes when the loot master publishes the export.</p>
+  <textarea id="paste" aria-label="Export JSON" spellcheck="false"></textarea>
+  <button id="load">Show it</button><span id="msg" role="status"></span>
+</details>
+</main>
+<footer class="wrap" id="foot"></footer>
+
+<script>
+{
+const CLS={Warrior:"#C69B6D",Paladin:"#F48CBA",Hunter:"#AAD372",Rogue:"#FFF468",Priest:"#FFFFFF",Shaman:"#0070DD",Mage:"#3FC7EB",Warlock:"#8788EE",Druid:"#FF7C0A"};
+const ROLE_ORDER={tank:0,healer:1,dps:2},ROLE_NAME={tank:"Tanks",healer:"Healers",dps:"Damage"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let D=null,role="all",sortKey="plus",open=new Set();
+const fmtDate=d=>{const [y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})};
+const fmtDur=m=>`${Math.floor(m/60)} h ${String(m%60).padStart(2,"0")} min`;
+
+function derive(d){
+  const P={},C={};
+  d.players.forEach(p=>P[p.id]={...p,plus:0,ms:0,os:0,raids:0,wins:[]});
+  d.characters.forEach(c=>C[c.name]=c);
+  const raids=[...d.raids].sort((a,b)=>a.date.localeCompare(b.date));
+  for(const r of raids){
+    const after=!d.plusResetAt||r.date>=d.plusResetAt;
+    r.attendance.forEach(a=>P[a.player]&&P[a.player].raids++);
+    for(const b of r.bosses)for(const x of b.drops){
+      const p=P[x.winner];if(!p)continue;
+      if(x.type==="MS"){p.ms++;if(after)p.plus++}else if(x.type==="OS")p.os++;
+      p.wins.push({...x,raid:r.id,date:r.date,boss:b.boss});
+    }
+  }
+  return {P,C,raids};
+}
+function mainChar(id,C){return Object.values(C).find(c=>c.player===id&&c.main)||Object.values(C).find(c=>c.player===id)}
+function dot(c){return `<i class="cls" style="background:${CLS[c?.class]||"#999"}" title="${esc(c?.class)}"></i>`}
+function pips(n){return `<span class="pips" aria-hidden="true">${"<i></i>".repeat(Math.min(n,8))}</span>`}
+
+function renderStandings(){
+  const {P,C,raids}=D._d;const total=raids.length;
+  const list=Object.values(P).map(p=>({...p,ch:mainChar(p.id,C)}));
+  const items=raids.reduce((n,r)=>n+r.bosses.reduce((m,b)=>m+b.drops.length,0),0);
+  const ms=list.reduce((n,p)=>n+p.ms,0),os=list.reduce((n,p)=>n+p.os,0);
+  const low=Math.min(...list.map(p=>p.plus)),first=list.filter(p=>p.plus===low).length;
+  $("figs").innerHTML=[[total,"raid nights logged"],[items,"items dropped"],[`${ms} · ${os}`,"won main spec · off spec"],[first,`first in line at +${low}`]]
+    .map(([b,s])=>`<div class="fig"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  const q=$("q").value.trim().toLowerCase();
+  let rows=list.filter(p=>(role==="all"||p.ch?.mainRole===role)&&(!q||p.discord.toLowerCase().includes(q)||Object.values(C).some(c=>c.player===p.id&&c.name.toLowerCase().includes(q))));
+  const cmp={plus:(a,b)=>a.plus-b.plus||a.discord.localeCompare(b.discord),name:(a,b)=>a.discord.localeCompare(b.discord),ms:(a,b)=>b.ms-a.ms||a.plus-b.plus,att:(a,b)=>b.raids-a.raids||a.plus-b.plus}[sortKey];
+  rows.sort(cmp);
+  const th=(k,l,num)=>`<th${num?' class="num"':""} aria-sort="${sortKey===k?(k==="plus"||k==="name"?"ascending":"descending"):"none"}"><button data-sort="${k}">${l}${sortKey===k?" ▾":""}</button></th>`;
+  let h=`<thead><tr>${th("name","Player")}<th>Character</th>${th("plus","+1",1)}${th("ms","Main spec",1)}<th class="num">Off spec</th>${th("att","Raids",1)}<th>Last item</th></tr></thead><tbody>`;
+  let last=null;
+  for(const p of rows){
+    if(sortKey==="plus"&&p.plus!==last){h+=`<tr class="grp${p.plus===low?" first":""}"><td colspan="7">${p.plus===low?"First in line · ":""}+${p.plus}</td></tr>`;last=p.plus}
+    const lw=p.wins.filter(w=>w.type!=="DE").at(-1);
+    const alts=Object.values(C).filter(c=>c.player===p.id&&!c.main);
+    h+=`<tr><td data-l="Player"><button class="rowbtn" data-p="${esc(p.id)}" aria-expanded="${open.has(p.id)}"><span class="who">${esc(p.discord)}</span><span class="rk">${esc(p.rank)}</span></button>${open.has(p.id)?hist(p):""}</td>
+    <td data-l="Character">${dot(p.ch)}${esc(p.ch?.name)} <span class="rk">${esc(p.ch?.mainSpec)} ${esc(p.ch?.class)}${alts.length?` · alt ${alts.map(a=>esc(a.name)).join(", ")}`:""}</span></td>
+    <td class="num plus" data-l="+1">${pips(p.plus)}+${p.plus}</td><td class="num" data-l="Main spec">${p.ms}</td><td class="num" data-l="Off spec">${p.os}</td>
+    <td class="num" data-l="Raids">${p.raids} / ${total}</td><td data-l="Last item">${lw?`<span class="it${lw.quality===5?" q5":""}">${esc(lw.item)}</span>`:'<span class="rk" style="margin:0">None yet</span>'}</td></tr>`;
+  }
+  if(!rows.length)h+=`<tr><td colspan="7">No one matches that search.</td></tr>`;
+  $("tally").innerHTML=h+"</tbody>";
+}
+function hist(p){
+  if(!p.wins.length)return `<ul class="hist"><li>No items yet.</li></ul>`;
+  return `<ul class="hist">${[...p.wins].reverse().map(w=>`<li><span class="tag ${w.type}">${w.type==="EX"?"Excluded":w.type}</span><span class="it${w.quality===5?" q5":""}">${esc(w.item)}</span> · ${esc(w.boss)}, <a href="#raid-${esc(w.raid)}">${esc(fmtDate(w.date))}</a></li>`).join("")}</ul>`;
+}
+
+function renderRaid(id){
+  const {raids,C,P}=D._d;
+  let i=raids.findIndex(r=>r.id===id);if(i<0)i=raids.length-1;
+  const r=raids[i];
+  $("strip").innerHTML=raids.map(x=>`<a href="#raid-${esc(x.id)}" aria-current="${x.id===r.id}"><b>${esc(fmtDate(x.date))}</b><span>${esc(x.instance)}</span></a>`).join("");
+  $("strip").querySelector("[aria-current=true]")?.scrollIntoView({block:"nearest",inline:"center"});
+  $("prev").disabled=i===0;$("next").disabled=i===raids.length-1;
+  $("prev").onclick=()=>i>0&&(location.hash="raid-"+raids[i-1].id);
+  $("next").onclick=()=>i<raids.length-1&&(location.hash="raid-"+raids[i+1].id);
+  const tries=r.bosses.reduce((n,b)=>n+b.attempts,0),wipes=tries-r.bosses.length;
+  const drops=r.bosses.flatMap(b=>b.drops);
+  const bosses=r.bosses.map(b=>`<article class="boss"><header><h3>${esc(b.boss)}</h3><small>${b.attempts===1?"Killed first try":`Killed on attempt ${b.attempts}`} · ${esc(b.killedAt)}</small></header>
+    ${b.drops.map(x=>{const pl=P[x.winner];const who=x.pug?`<span class="tag PUG">PUG</span>${dot(C[x.character])}<b>${esc(x.character)}</b>`:`${dot(C[x.character])}<b>${esc(pl?.discord)}</b> <span class="rk" style="margin:0">› ${esc(x.character)}</span>`;
+      const chg=x.type==="EX"?"No +1":x.type==="MS"?`+${x.plusBefore} → <b>+${x.plusAfter}</b>${x.pug?" tonight":""}`:x.type==="OS"?"No change":"";
+      return `<div class="drop"><span class="it${x.quality===5?" q5":""}">${esc(x.item)}</span>
+      <span>${x.type==="DE"?'<span class="tag DE">Unclaimed</span><span class="rk" style="margin:0">No one rolled</span>':`<span class="tag ${x.type}">${x.type==="EX"?"Excluded":x.type}</span>${who}`}</span>
+      <span class="chg">${chg}</span></div>`}).join("")}</article>`).join("");
+  const att=[...r.attendance].map(a=>({...a,pl:P[a.player]}));
+  const guests=att.filter(a=>a.pug||!a.pl);
+  const off=att.filter(a=>a.pl&&a.pl.rankIndex<=1).sort((a,b)=>a.pl.rankIndex-b.pl.rankIndex||ROLE_ORDER[a.role]-ROLE_ORDER[b.role]);
+  const rest=att.filter(a=>!off.includes(a)&&!guests.includes(a));
+  const li=a=>`<li><span>${dot(C[a.character])}${a.pl?`<b>${esc(a.pl.discord)}</b> › ${esc(a.character)}`:`<b>${esc(a.character)}</b> <span class="tag PUG">PUG</span>`}</span><span>${esc(a.spec)}${a.pl&&a.pl.rankIndex<=1?` · ${esc(a.pl.rank)}`:""}</span></li>`;
+  const grp=(t,l)=>l.length?`<h4>${t} (${l.length})</h4><ul>${l.map(li).join("")}</ul>`:"";
+  $("night").innerHTML=`<div class="nhead"><h2>${esc(r.instance)}, ${esc(fmtDate(r.date))}</h2>
+    <div class="stat"><b>${fmtDur(r.durationMin)}</b><span>${esc(r.start)} to ${esc(r.end)}</span></div>
+    <div class="stat"><b>${r.bosses.length}</b><span>bosses killed</span></div>
+    <div class="stat"><b>${wipes}</b><span>${wipes===1?"wipe":"wipes"}</span></div>
+    <div class="stat"><b>${drops.filter(x=>x.type==="MS").length} · ${drops.filter(x=>x.type==="OS").length}</b><span>items main spec · off spec</span></div>
+    <div class="stat"><b>${att.length}</b><span>raiders${guests.length?` (${guests.length} PUG${guests.length>1?"s":""})`:""} · loot master ${esc(P[r.lootMaster]?.discord||r.lootMaster)}</span></div></div>
+    <div>${bosses}</div>
+    <aside class="att"><h3>Attendance</h3>${grp("Officers",off)}${["tank","healer","dps"].map(k=>grp(ROLE_NAME[k],rest.filter(a=>a.role===k).sort((a,b)=>(a.pl?.rankIndex??9)-(b.pl?.rankIndex??9)||a.character.localeCompare(b.character)))).join("")}${grp("Guests",guests)}</aside>`;
+}
+
+function route(){
+  const h=location.hash.slice(1);const raid=h.startsWith("raid");
+  $("v-standings").hidden=raid;$("v-raids").hidden=!raid;
+  $("tab-standings").toggleAttribute("aria-current",!raid);$("tab-raids").toggleAttribute("aria-current",raid);
+  if(!raid)$("tab-standings").setAttribute("aria-current","page");else $("tab-raids").setAttribute("aria-current","page");
+  if(!D)return;
+  raid?renderRaid(h.startsWith("raid-")?h.slice(5):""):renderStandings();
+}
+function use(d){
+  if(!d||!Array.isArray(d.players)||!Array.isArray(d.characters)||!Array.isArray(d.raids))throw new Error("That isn't a ledger export: it needs players, characters and raids.");
+  D=d;D._d=derive(d);
+  const g=d.generatedAt?new Date(d.generatedAt):null;
+  $("updated").textContent=g&&!isNaN(g)?"updated "+g.toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"";
+  $("foot").textContent=`Export ${d.exportSeq?"#"+d.exportSeq:"(unnumbered)"} · schema v${d.schema??"?"} · ${d.plusResetAt?"+1 counts since "+fmtDate(d.plusResetAt):"+1 counts since the first logged raid"} · PUGs ${({"equal":"roll equal to guild members","after-guild-ms":"roll after guild main spec","os-only":"roll off spec only"})[d.pugPriority]||"follow the loot master's setting"} and stay out of the standings · published by the loot master from the addon and app exports.`;
+  route();
+}
+$("roles").innerHTML=[["all","Everyone"],["tank","Tanks"],["healer","Healers"],["dps","Damage"]].map(([k,l])=>`<button class="chip" data-role="${k}" aria-pressed="${k==="all"}">${l}</button>`).join("");
+$("roles").addEventListener("click",e=>{const b=e.target.closest("[data-role]");if(!b)return;role=b.dataset.role;$("roles").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));renderStandings()});
+$("q").addEventListener("input",renderStandings);
+$("tally").addEventListener("click",e=>{const s=e.target.closest("[data-sort]");if(s){sortKey=s.dataset.sort;return renderStandings()}
+  const p=e.target.closest("[data-p]");if(p){open.has(p.dataset.p)?open.delete(p.dataset.p):open.add(p.dataset.p);renderStandings()}});
+$("tab-raids").addEventListener("click",e=>{if(D&&location.hash.startsWith("#raid-")){e.preventDefault()}});
+$("load").addEventListener("click",()=>{try{use(JSON.parse($("paste").value));$("msg").textContent="Showing the pasted export on this screen.";}catch(err){$("msg").textContent=err.message||"That text isn't valid JSON."}});
+addEventListener("hashchange",route);
+route();
+fetch("data.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(use).catch(()=>{$("figs").innerHTML='<div class="fig" style="grid-column:1/-1"><span>The ledger data could not be loaded.</span></div>'});
+}
+</script>
+</body>
+</html>

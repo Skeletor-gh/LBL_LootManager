@@ -1,0 +1,2899 @@
+{
+ "schema": 1,
+ "guild": "Low Battery Lounge",
+ "generatedAt": "2026-12-11T09:10",
+ "sources": {
+  "addon": "LBL_LootManager addon export",
+  "app": "LBL_LootManager app export"
+ },
+ "plusResetAt": null,
+ "exportSeq": 14,
+ "pugPriority": "after-guild-ms",
+ "sample": true,
+ "players": [
+  {
+   "id": "lanternkeeper",
+   "discord": "lanternkeeper",
+   "rank": "Guild Master",
+   "rankIndex": 0
+  },
+  {
+   "id": "mossbeard",
+   "discord": "mossbeard",
+   "rank": "Officer",
+   "rankIndex": 1
+  },
+  {
+   "id": "velvetmoth",
+   "discord": "velvetmoth",
+   "rank": "Officer",
+   "rankIndex": 1
+  },
+  {
+   "id": "quietember",
+   "discord": "quietember",
+   "rank": "Officer",
+   "rankIndex": 1
+  },
+  {
+   "id": "teacupknight",
+   "discord": "teacupknight",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "ironkettle",
+   "discord": "ironkettle",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "sleepyowl",
+   "discord": "sleepyowl",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "nightjar",
+   "discord": "nightjar",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "fernshadow",
+   "discord": "fernshadow",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "bramblejack",
+   "discord": "bramblejack",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "hollowpine",
+   "discord": "hollowpine",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "candlewick",
+   "discord": "candlewick",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "duskvane",
+   "discord": "duskvane",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "oakenhearth",
+   "discord": "oakenhearth",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "rustlewind",
+   "discord": "rustlewind",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "copperfinch",
+   "discord": "copperfinch",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "lowtide",
+   "discord": "lowtide",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "grimsby",
+   "discord": "grimsby",
+   "rank": "Member",
+   "rankIndex": 3
+  },
+  {
+   "id": "sunpetal",
+   "discord": "sunpetal",
+   "rank": "Raider",
+   "rankIndex": 2
+  },
+  {
+   "id": "wanderingstar",
+   "discord": "wanderingstar",
+   "rank": "Member",
+   "rankIndex": 3
+  },
+  {
+   "id": "mapleguard",
+   "discord": "mapleguard",
+   "rank": "Member",
+   "rankIndex": 3
+  },
+  {
+   "id": "bluebell",
+   "discord": "bluebell",
+   "rank": "Member",
+   "rankIndex": 3
+  },
+  {
+   "id": "smokestack",
+   "discord": "smokestack",
+   "rank": "Member",
+   "rankIndex": 3
+  },
+  {
+   "id": "kettledrum",
+   "discord": "kettledrum",
+   "rank": "Trial",
+   "rankIndex": 4
+  },
+  {
+   "id": "slowfuse",
+   "discord": "slowfuse",
+   "rank": "Trial",
+   "rankIndex": 4
+  }
+ ],
+ "characters": [
+  {
+   "name": "Brannoc",
+   "player": "lanternkeeper",
+   "class": "Paladin",
+   "mainSpec": "Holy",
+   "mainRole": "healer",
+   "offSpecs": [
+    {
+     "spec": "Retribution",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Thrumgar",
+   "player": "mossbeard",
+   "class": "Warrior",
+   "mainSpec": "Protection",
+   "mainRole": "tank",
+   "offSpecs": [
+    {
+     "spec": "Fury",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Aelinwe",
+   "player": "velvetmoth",
+   "class": "Priest",
+   "mainSpec": "Holy",
+   "mainRole": "healer",
+   "offSpecs": [
+    {
+     "spec": "Shadow",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Corvane",
+   "player": "quietember",
+   "class": "Mage",
+   "mainSpec": "Fire",
+   "mainRole": "dps",
+   "offSpecs": [
+    {
+     "spec": "Frost",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Oswin",
+   "player": "teacupknight",
+   "class": "Warrior",
+   "mainSpec": "Protection",
+   "mainRole": "tank",
+   "offSpecs": [
+    {
+     "spec": "Arms",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Dorrik",
+   "player": "ironkettle",
+   "class": "Warrior",
+   "mainSpec": "Fury",
+   "mainRole": "dps",
+   "offSpecs": [
+    {
+     "spec": "Protection",
+     "role": "tank"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Feyra",
+   "player": "sleepyowl",
+   "class": "Druid",
+   "mainSpec": "Restoration",
+   "mainRole": "healer",
+   "offSpecs": [
+    {
+     "spec": "Feral",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Kestrel",
+   "player": "nightjar",
+   "class": "Rogue",
+   "mainSpec": "Combat",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Lysandre",
+   "player": "fernshadow",
+   "class": "Hunter",
+   "mainSpec": "Marksmanship",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Tobble",
+   "player": "bramblejack",
+   "class": "Warlock",
+   "mainSpec": "Destruction",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Maerith",
+   "player": "hollowpine",
+   "class": "Priest",
+   "mainSpec": "Holy",
+   "mainRole": "healer",
+   "offSpecs": [
+    {
+     "spec": "Discipline",
+     "role": "healer"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Morrow",
+   "player": "hollowpine",
+   "class": "Warlock",
+   "mainSpec": "Affliction",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": false
+  },
+  {
+   "name": "Seren",
+   "player": "candlewick",
+   "class": "Mage",
+   "mainSpec": "Frost",
+   "mainRole": "dps",
+   "offSpecs": [
+    {
+     "spec": "Arcane",
+     "role": "dps"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Vexa",
+   "player": "duskvane",
+   "class": "Warlock",
+   "mainSpec": "Affliction",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Haldor",
+   "player": "oakenhearth",
+   "class": "Paladin",
+   "mainSpec": "Holy",
+   "mainRole": "healer",
+   "offSpecs": [
+    {
+     "spec": "Protection",
+     "role": "tank"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Pip",
+   "player": "rustlewind",
+   "class": "Rogue",
+   "mainSpec": "Combat",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Ardyn",
+   "player": "copperfinch",
+   "class": "Hunter",
+   "mainSpec": "Beast Mastery",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Isolde",
+   "player": "lowtide",
+   "class": "Mage",
+   "mainSpec": "Fire",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Grimsby",
+   "player": "grimsby",
+   "class": "Warrior",
+   "mainSpec": "Fury",
+   "mainRole": "dps",
+   "offSpecs": [
+    {
+     "spec": "Protection",
+     "role": "tank"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Elowen",
+   "player": "sunpetal",
+   "class": "Druid",
+   "mainSpec": "Feral",
+   "mainRole": "tank",
+   "offSpecs": [
+    {
+     "spec": "Restoration",
+     "role": "healer"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Thessaly",
+   "player": "wanderingstar",
+   "class": "Priest",
+   "mainSpec": "Shadow",
+   "mainRole": "dps",
+   "offSpecs": [
+    {
+     "spec": "Holy",
+     "role": "healer"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Ronan",
+   "player": "mapleguard",
+   "class": "Paladin",
+   "mainSpec": "Retribution",
+   "mainRole": "dps",
+   "offSpecs": [
+    {
+     "spec": "Holy",
+     "role": "healer"
+    }
+   ],
+   "main": true
+  },
+  {
+   "name": "Nessa",
+   "player": "bluebell",
+   "class": "Hunter",
+   "mainSpec": "Survival",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Bram",
+   "player": "smokestack",
+   "class": "Warlock",
+   "mainSpec": "Demonology",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Ottilie",
+   "player": "kettledrum",
+   "class": "Rogue",
+   "mainSpec": "Combat",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Fenwick",
+   "player": "slowfuse",
+   "class": "Mage",
+   "mainSpec": "Arcane",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Zelnar",
+   "player": null,
+   "pug": true,
+   "class": "Hunter",
+   "mainSpec": "Marksmanship",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Brightwater",
+   "player": null,
+   "pug": true,
+   "class": "Priest",
+   "mainSpec": "Holy",
+   "mainRole": "healer",
+   "offSpecs": [],
+   "main": true
+  },
+  {
+   "name": "Korvash",
+   "player": null,
+   "pug": true,
+   "class": "Warrior",
+   "mainSpec": "Fury",
+   "mainRole": "dps",
+   "offSpecs": [],
+   "main": true
+  }
+ ],
+ "raids": [
+  {
+   "id": "2026-11-12-mc",
+   "date": "2026-11-12",
+   "instance": "Molten Core",
+   "start": "20:00",
+   "end": "22:55",
+   "durationMin": 175,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "ironkettle",
+     "character": "Dorrik",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "nightjar",
+     "character": "Kestrel",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "fernshadow",
+     "character": "Lysandre",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "hollowpine",
+     "character": "Maerith",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "candlewick",
+     "character": "Seren",
+     "spec": "Frost",
+     "role": "dps"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "copperfinch",
+     "character": "Ardyn",
+     "spec": "Beast Mastery",
+     "role": "dps"
+    },
+    {
+     "player": "lowtide",
+     "character": "Isolde",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Lucifron",
+     "attempts": 2,
+     "killedAt": "20:34",
+     "drops": [
+      {
+       "item": "Lawbringer Boots",
+       "quality": 4,
+       "winner": "lanternkeeper",
+       "character": "Brannoc",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      },
+      {
+       "item": "Choker of Enlightenment",
+       "quality": 4,
+       "winner": "sleepyowl",
+       "character": "Feyra",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 8
+      }
+     ]
+    },
+    {
+     "boss": "Magmadar",
+     "attempts": 3,
+     "killedAt": "21:02",
+     "drops": [
+      {
+       "item": "Earthshaker",
+       "quality": 4,
+       "winner": "grimsby",
+       "character": "Grimsby",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 3
+      },
+      {
+       "item": "Nightslayer Pants",
+       "quality": 4,
+       "winner": "nightjar",
+       "character": "Kestrel",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Gehennas",
+     "attempts": 1,
+     "killedAt": "21:19",
+     "drops": [
+      {
+       "item": "Nightslayer Gloves",
+       "quality": 4,
+       "winner": "rustlewind",
+       "character": "Pip",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      },
+      {
+       "item": "Giantstalker's Gloves",
+       "quality": 4,
+       "winner": "fernshadow",
+       "character": "Lysandre",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Garr",
+     "attempts": 2,
+     "killedAt": "21:47",
+     "drops": [
+      {
+       "item": "Aurastone Hammer",
+       "quality": 4,
+       "winner": "velvetmoth",
+       "character": "Aelinwe",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 5
+      },
+      {
+       "item": "Drillborer Disk",
+       "quality": 4,
+       "winner": "teacupknight",
+       "character": "Oswin",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 1
+      }
+     ]
+    },
+    {
+     "boss": "Shazzrah",
+     "attempts": 1,
+     "killedAt": "22:01",
+     "drops": [
+      {
+       "item": "Cenarion Gloves",
+       "quality": 4,
+       "winner": null,
+       "type": "DE"
+      },
+      {
+       "item": "Gloves of Prophecy",
+       "quality": 4,
+       "winner": "wanderingstar",
+       "character": "Thessaly",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Baron Geddon",
+     "attempts": 2,
+     "killedAt": "22:23",
+     "drops": [
+      {
+       "item": "Arcanist Mantle",
+       "quality": 4,
+       "winner": "candlewick",
+       "character": "Seren",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      },
+      {
+       "item": "Bindings of the Windseeker",
+       "quality": 5,
+       "winner": "copperfinch",
+       "character": "Ardyn",
+       "type": "EX",
+       "note": "Legendary: awarded by the officers",
+       "plusBefore": 0,
+       "plusAfter": 0
+      }
+     ]
+    },
+    {
+     "boss": "Golemagg the Incinerator",
+     "attempts": 2,
+     "killedAt": "22:51",
+     "drops": [
+      {
+       "item": "Breastplate of Might",
+       "quality": 4,
+       "winner": "teacupknight",
+       "character": "Oswin",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 1
+      },
+      {
+       "item": "Robes of Prophecy",
+       "quality": 4,
+       "winner": "hollowpine",
+       "character": "Maerith",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-15-ony",
+   "date": "2026-11-15",
+   "instance": "Onyxia's Lair",
+   "start": "20:00",
+   "end": "20:43",
+   "durationMin": 43,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "ironkettle",
+     "character": "Dorrik",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "nightjar",
+     "character": "Kestrel",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "fernshadow",
+     "character": "Lysandre",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "candlewick",
+     "character": "Seren",
+     "spec": "Frost",
+     "role": "dps"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "copperfinch",
+     "character": "Ardyn",
+     "spec": "Beast Mastery",
+     "role": "dps"
+    },
+    {
+     "player": "lowtide",
+     "character": "Isolde",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "bluebell",
+     "character": "Nessa",
+     "spec": "Survival",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    },
+    {
+     "player": "kettledrum",
+     "character": "Ottilie",
+     "spec": "Combat",
+     "role": "dps"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Onyxia",
+     "attempts": 3,
+     "killedAt": "20:36",
+     "drops": [
+      {
+       "item": "Dragonstalker's Helm",
+       "quality": 4,
+       "winner": "copperfinch",
+       "character": "Ardyn",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 3
+      },
+      {
+       "item": "Halo of Transcendence",
+       "quality": 4,
+       "winner": "wanderingstar",
+       "character": "Thessaly",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      },
+      {
+       "item": "Helm of Wrath",
+       "quality": 4,
+       "winner": "mossbeard",
+       "character": "Thrumgar",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-19-mc",
+   "date": "2026-11-19",
+   "instance": "Molten Core",
+   "start": "20:00",
+   "end": "23:21",
+   "durationMin": 201,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "ironkettle",
+     "character": "Dorrik",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "nightjar",
+     "character": "Kestrel",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "hollowpine",
+     "character": "Maerith",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "candlewick",
+     "character": "Seren",
+     "spec": "Frost",
+     "role": "dps"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "copperfinch",
+     "character": "Ardyn",
+     "spec": "Beast Mastery",
+     "role": "dps"
+    },
+    {
+     "player": "lowtide",
+     "character": "Isolde",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sunpetal",
+     "character": "Elowen",
+     "spec": "Feral",
+     "role": "tank"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "bluebell",
+     "character": "Nessa",
+     "spec": "Survival",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    },
+    {
+     "player": "kettledrum",
+     "character": "Ottilie",
+     "spec": "Combat",
+     "role": "dps"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Lucifron",
+     "attempts": 1,
+     "killedAt": "20:22",
+     "drops": [
+      {
+       "item": "Lawbringer Boots",
+       "quality": 4,
+       "winner": "oakenhearth",
+       "character": "Haldor",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      },
+      {
+       "item": "Choker of Enlightenment",
+       "quality": 4,
+       "winner": "lowtide",
+       "character": "Isolde",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 10
+      }
+     ]
+    },
+    {
+     "boss": "Magmadar",
+     "attempts": 2,
+     "killedAt": "20:52",
+     "drops": [
+      {
+       "item": "Nightslayer Pants",
+       "quality": 4,
+       "winner": "kettledrum",
+       "character": "Ottilie",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 1
+      },
+      {
+       "item": "Medallion of Steadfast Might",
+       "quality": 4,
+       "winner": "sunpetal",
+       "character": "Elowen",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Gehennas",
+     "attempts": 1,
+     "killedAt": "21:06",
+     "drops": [
+      {
+       "item": "Giantstalker's Gloves",
+       "quality": 4,
+       "winner": "bluebell",
+       "character": "Nessa",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 2
+      },
+      {
+       "item": "Nightslayer Gloves",
+       "quality": 4,
+       "winner": "nightjar",
+       "character": "Kestrel",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Garr",
+     "attempts": 1,
+     "killedAt": "21:21",
+     "drops": [
+      {
+       "item": "Felheart Horns",
+       "quality": 4,
+       "winner": "bramblejack",
+       "character": "Tobble",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 3
+      },
+      {
+       "item": "Drillborer Disk",
+       "quality": 4,
+       "winner": "mossbeard",
+       "character": "Thrumgar",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 1
+      }
+     ]
+    },
+    {
+     "boss": "Shazzrah",
+     "attempts": 1,
+     "killedAt": "21:37",
+     "drops": [
+      {
+       "item": "Arcanist Gloves",
+       "quality": 4,
+       "winner": "quietember",
+       "character": "Corvane",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 3
+      },
+      {
+       "item": "Gloves of Prophecy",
+       "quality": 4,
+       "winner": "velvetmoth",
+       "character": "Aelinwe",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Baron Geddon",
+     "attempts": 1,
+     "killedAt": "21:54",
+     "drops": [
+      {
+       "item": "Giantstalker's Epaulets",
+       "quality": 4,
+       "winner": null,
+       "type": "DE"
+      },
+      {
+       "item": "Arcanist Mantle",
+       "quality": 4,
+       "winner": "quietember",
+       "character": "Corvane",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Golemagg the Incinerator",
+     "attempts": 1,
+     "killedAt": "22:14",
+     "drops": [
+      {
+       "item": "Robes of Prophecy",
+       "quality": 4,
+       "winner": "hollowpine",
+       "character": "Maerith",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      },
+      {
+       "item": "Azuresong Mageblade",
+       "quality": 4,
+       "winner": "duskvane",
+       "character": "Vexa",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 5
+      }
+     ]
+    },
+    {
+     "boss": "Sulfuron Harbinger",
+     "attempts": 2,
+     "killedAt": "22:43",
+     "drops": [
+      {
+       "item": "Lawbringer Spaulders",
+       "quality": 4,
+       "winner": "lanternkeeper",
+       "character": "Brannoc",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      },
+      {
+       "item": "Felheart Shoulder Pads",
+       "quality": 4,
+       "winner": "duskvane",
+       "character": "Vexa",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Majordomo Executus",
+     "attempts": 3,
+     "killedAt": "23:16",
+     "drops": [
+      {
+       "item": "Sash of Whispered Secrets",
+       "quality": 4,
+       "winner": "smokestack",
+       "character": "Bram",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 6
+      },
+      {
+       "item": "Core Forged Greaves",
+       "quality": 4,
+       "winner": "teacupknight",
+       "character": "Oswin",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-26-mc",
+   "date": "2026-11-26",
+   "instance": "Molten Core",
+   "start": "20:00",
+   "end": "23:46",
+   "durationMin": 226,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "ironkettle",
+     "character": "Dorrik",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "nightjar",
+     "character": "Kestrel",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "fernshadow",
+     "character": "Lysandre",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "hollowpine",
+     "character": "Maerith",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "copperfinch",
+     "character": "Ardyn",
+     "spec": "Beast Mastery",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sunpetal",
+     "character": "Elowen",
+     "spec": "Feral",
+     "role": "tank"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "bluebell",
+     "character": "Nessa",
+     "spec": "Survival",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    },
+    {
+     "player": "kettledrum",
+     "character": "Ottilie",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "slowfuse",
+     "character": "Fenwick",
+     "spec": "Arcane",
+     "role": "dps"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Lucifron",
+     "attempts": 1,
+     "killedAt": "20:23",
+     "drops": [
+      {
+       "item": "Lawbringer Boots",
+       "quality": 4,
+       "winner": "oakenhearth",
+       "character": "Haldor",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      },
+      {
+       "item": "Felheart Gloves",
+       "quality": 4,
+       "winner": "bramblejack",
+       "character": "Tobble",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Magmadar",
+     "attempts": 1,
+     "killedAt": "20:40",
+     "drops": [
+      {
+       "item": "Striker's Mark",
+       "quality": 4,
+       "winner": "ironkettle",
+       "character": "Dorrik",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 10
+      },
+      {
+       "item": "Medallion of Steadfast Might",
+       "quality": 4,
+       "winner": "sunpetal",
+       "character": "Elowen",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Gehennas",
+     "attempts": 1,
+     "killedAt": "20:57",
+     "drops": [
+      {
+       "item": "Nightslayer Gloves",
+       "quality": 4,
+       "winner": "rustlewind",
+       "character": "Pip",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      },
+      {
+       "item": "Giantstalker's Gloves",
+       "quality": 4,
+       "winner": "fernshadow",
+       "character": "Lysandre",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Garr",
+     "attempts": 1,
+     "killedAt": "21:20",
+     "drops": [
+      {
+       "item": "Brutality Blade",
+       "quality": 4,
+       "winner": "kettledrum",
+       "character": "Ottilie",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 5
+      },
+      {
+       "item": "Aurastone Hammer",
+       "quality": 4,
+       "winner": "sleepyowl",
+       "character": "Feyra",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 4
+      }
+     ]
+    },
+    {
+     "boss": "Shazzrah",
+     "attempts": 1,
+     "killedAt": "21:36",
+     "drops": [
+      {
+       "item": "Cenarion Gloves",
+       "quality": 4,
+       "winner": "sleepyowl",
+       "character": "Feyra",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      },
+      {
+       "item": "Gloves of Prophecy",
+       "quality": 4,
+       "winner": "hollowpine",
+       "character": "Maerith",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Baron Geddon",
+     "attempts": 1,
+     "killedAt": "21:54",
+     "drops": [
+      {
+       "item": "Bindings of the Windseeker",
+       "quality": 5,
+       "winner": "grimsby",
+       "character": "Grimsby",
+       "type": "EX",
+       "note": "Legendary: awarded by the officers",
+       "plusBefore": 1,
+       "plusAfter": 1
+      },
+      {
+       "item": "Giantstalker's Epaulets",
+       "quality": 4,
+       "winner": "copperfinch",
+       "character": "Ardyn",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Golemagg the Incinerator",
+     "attempts": 1,
+     "killedAt": "22:06",
+     "drops": [
+      {
+       "item": "Azuresong Mageblade",
+       "quality": 4,
+       "winner": "smokestack",
+       "character": "Bram",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      },
+      {
+       "item": "Staff of Dominance",
+       "quality": 4,
+       "winner": "slowfuse",
+       "character": "Fenwick",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 4
+      }
+     ]
+    },
+    {
+     "boss": "Sulfuron Harbinger",
+     "attempts": 1,
+     "killedAt": "22:29",
+     "drops": [
+      {
+       "item": "Lawbringer Spaulders",
+       "quality": 4,
+       "winner": "lanternkeeper",
+       "character": "Brannoc",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 1
+      },
+      {
+       "item": "Pauldrons of Might",
+       "quality": 4,
+       "winner": "grimsby",
+       "character": "Grimsby",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 4
+      }
+     ]
+    },
+    {
+     "boss": "Majordomo Executus",
+     "attempts": 1,
+     "killedAt": "22:46",
+     "drops": [
+      {
+       "item": "Cauterizing Band",
+       "quality": 4,
+       "winner": "velvetmoth",
+       "character": "Aelinwe",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 4
+      },
+      {
+       "item": "Core Forged Greaves",
+       "quality": 4,
+       "winner": "mossbeard",
+       "character": "Thrumgar",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Ragnaros",
+     "attempts": 4,
+     "killedAt": "23:37",
+     "drops": [
+      {
+       "item": "Legplates of Wrath",
+       "quality": 4,
+       "winner": "ironkettle",
+       "character": "Dorrik",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 4
+      },
+      {
+       "item": "Netherwind Pants",
+       "quality": 4,
+       "winner": "slowfuse",
+       "character": "Fenwick",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 2
+      },
+      {
+       "item": "Stormrage Legguards",
+       "quality": 4,
+       "winner": "sleepyowl",
+       "character": "Feyra",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-ony",
+   "date": "2026-11-29",
+   "instance": "Onyxia's Lair",
+   "start": "20:00",
+   "end": "20:28",
+   "durationMin": 28,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "nightjar",
+     "character": "Kestrel",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "fernshadow",
+     "character": "Lysandre",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "candlewick",
+     "character": "Seren",
+     "spec": "Frost",
+     "role": "dps"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "copperfinch",
+     "character": "Ardyn",
+     "spec": "Beast Mastery",
+     "role": "dps"
+    },
+    {
+     "player": "lowtide",
+     "character": "Isolde",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sunpetal",
+     "character": "Elowen",
+     "spec": "Feral",
+     "role": "tank"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "bluebell",
+     "character": "Nessa",
+     "spec": "Survival",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    },
+    {
+     "player": "kettledrum",
+     "character": "Ottilie",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "slowfuse",
+     "character": "Fenwick",
+     "spec": "Arcane",
+     "role": "dps"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Onyxia",
+     "attempts": 1,
+     "killedAt": "20:20",
+     "drops": [
+      {
+       "item": "Onyxia Tooth Pendant",
+       "quality": 4,
+       "winner": "bluebell",
+       "character": "Nessa",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 7
+      },
+      {
+       "item": "Nemesis Skullcap",
+       "quality": 4,
+       "winner": "bramblejack",
+       "character": "Tobble",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      },
+      {
+       "item": "Deathbringer",
+       "quality": 4,
+       "winner": "mapleguard",
+       "character": "Ronan",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-mc",
+   "date": "2026-12-03",
+   "instance": "Molten Core",
+   "start": "20:00",
+   "end": "23:02",
+   "durationMin": 182,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "ironkettle",
+     "character": "Dorrik",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "nightjar",
+     "character": "Kestrel",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "fernshadow",
+     "character": "Lysandre",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "hollowpine",
+     "character": "Maerith",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "candlewick",
+     "character": "Seren",
+     "spec": "Frost",
+     "role": "dps"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "copperfinch",
+     "character": "Ardyn",
+     "spec": "Beast Mastery",
+     "role": "dps"
+    },
+    {
+     "player": "lowtide",
+     "character": "Isolde",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sunpetal",
+     "character": "Elowen",
+     "spec": "Feral",
+     "role": "tank"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    },
+    {
+     "player": "slowfuse",
+     "character": "Fenwick",
+     "spec": "Arcane",
+     "role": "dps"
+    },
+    {
+     "player": null,
+     "pug": true,
+     "character": "Zelnar",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": null,
+     "pug": true,
+     "character": "Brightwater",
+     "spec": "Holy",
+     "role": "healer"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Lucifron",
+     "attempts": 1,
+     "killedAt": "20:20",
+     "drops": [
+      {
+       "item": "Choker of Enlightenment",
+       "quality": 4,
+       "winner": "lowtide",
+       "character": "Isolde",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 8
+      },
+      {
+       "item": "Felheart Gloves",
+       "quality": 4,
+       "winner": "duskvane",
+       "character": "Vexa",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Magmadar",
+     "attempts": 1,
+     "killedAt": "20:36",
+     "drops": [
+      {
+       "item": "Earthshaker",
+       "quality": 4,
+       "winner": "mapleguard",
+       "character": "Ronan",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 3
+      },
+      {
+       "item": "Striker's Mark",
+       "quality": 4,
+       "winner": null,
+       "pug": true,
+       "character": "Zelnar",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 1
+      }
+     ]
+    },
+    {
+     "boss": "Gehennas",
+     "attempts": 1,
+     "killedAt": "20:52",
+     "drops": [
+      {
+       "item": "Giantstalker's Gloves",
+       "quality": 4,
+       "winner": "copperfinch",
+       "character": "Ardyn",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      },
+      {
+       "item": "Nightslayer Gloves",
+       "quality": 4,
+       "winner": "rustlewind",
+       "character": "Pip",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Garr",
+     "attempts": 1,
+     "killedAt": "21:02",
+     "drops": [
+      {
+       "item": "Aurastone Hammer",
+       "quality": 4,
+       "winner": null,
+       "pug": true,
+       "character": "Brightwater",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 1
+      },
+      {
+       "item": "Felheart Horns",
+       "quality": 4,
+       "winner": "duskvane",
+       "character": "Vexa",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Shazzrah",
+     "attempts": 1,
+     "killedAt": "21:19",
+     "drops": [
+      {
+       "item": "Cenarion Gloves",
+       "quality": 4,
+       "winner": "sunpetal",
+       "character": "Elowen",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 1
+      },
+      {
+       "item": "Gloves of Prophecy",
+       "quality": 4,
+       "winner": "hollowpine",
+       "character": "Maerith",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Baron Geddon",
+     "attempts": 1,
+     "killedAt": "21:34",
+     "drops": [
+      {
+       "item": "Bindings of the Windseeker",
+       "quality": 5,
+       "winner": "rustlewind",
+       "character": "Pip",
+       "type": "EX",
+       "note": "Legendary: awarded by the officers",
+       "plusBefore": 3,
+       "plusAfter": 3
+      },
+      {
+       "item": "Giantstalker's Epaulets",
+       "quality": 4,
+       "winner": "fernshadow",
+       "character": "Lysandre",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Golemagg the Incinerator",
+     "attempts": 1,
+     "killedAt": "21:55",
+     "drops": [
+      {
+       "item": "Staff of Dominance",
+       "quality": 4,
+       "winner": "candlewick",
+       "character": "Seren",
+       "type": "MS",
+       "plusBefore": 1,
+       "plusAfter": 2,
+       "contenders": 7
+      },
+      {
+       "item": "Azuresong Mageblade",
+       "quality": 4,
+       "winner": "slowfuse",
+       "character": "Fenwick",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 7
+      }
+     ]
+    },
+    {
+     "boss": "Sulfuron Harbinger",
+     "attempts": 1,
+     "killedAt": "22:10",
+     "drops": [
+      {
+       "item": "Shadowstrike",
+       "quality": 4,
+       "winner": "ironkettle",
+       "character": "Dorrik",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 3
+      },
+      {
+       "item": "Lawbringer Spaulders",
+       "quality": 4,
+       "winner": "mapleguard",
+       "character": "Ronan",
+       "type": "OS",
+       "plusBefore": 2,
+       "plusAfter": 2,
+       "contenders": 1
+      }
+     ]
+    },
+    {
+     "boss": "Majordomo Executus",
+     "attempts": 1,
+     "killedAt": "22:30",
+     "drops": [
+      {
+       "item": "Core Forged Greaves",
+       "quality": 4,
+       "winner": "teacupknight",
+       "character": "Oswin",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      },
+      {
+       "item": "Gloves of the Hypnotic Flame",
+       "quality": 4,
+       "winner": "lowtide",
+       "character": "Isolde",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 7
+      }
+     ]
+    },
+    {
+     "boss": "Ragnaros",
+     "attempts": 2,
+     "killedAt": "22:56",
+     "drops": [
+      {
+       "item": "Judgement Legplates",
+       "quality": 4,
+       "winner": "oakenhearth",
+       "character": "Haldor",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 3
+      },
+      {
+       "item": "Legplates of Wrath",
+       "quality": 4,
+       "winner": "grimsby",
+       "character": "Grimsby",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 3
+      },
+      {
+       "item": "Band of Accuria",
+       "quality": 4,
+       "winner": "mapleguard",
+       "character": "Ronan",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-mc",
+   "date": "2026-12-10",
+   "instance": "Molten Core",
+   "start": "20:00",
+   "end": "23:00",
+   "durationMin": 180,
+   "lootMaster": "lanternkeeper",
+   "attendance": [
+    {
+     "player": "lanternkeeper",
+     "character": "Brannoc",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "mossbeard",
+     "character": "Thrumgar",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "velvetmoth",
+     "character": "Aelinwe",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "quietember",
+     "character": "Corvane",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "teacupknight",
+     "character": "Oswin",
+     "spec": "Protection",
+     "role": "tank"
+    },
+    {
+     "player": "ironkettle",
+     "character": "Dorrik",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "sleepyowl",
+     "character": "Feyra",
+     "spec": "Restoration",
+     "role": "healer"
+    },
+    {
+     "player": "bramblejack",
+     "character": "Tobble",
+     "spec": "Destruction",
+     "role": "dps"
+    },
+    {
+     "player": "hollowpine",
+     "character": "Maerith",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "candlewick",
+     "character": "Seren",
+     "spec": "Frost",
+     "role": "dps"
+    },
+    {
+     "player": "duskvane",
+     "character": "Vexa",
+     "spec": "Affliction",
+     "role": "dps"
+    },
+    {
+     "player": "oakenhearth",
+     "character": "Haldor",
+     "spec": "Holy",
+     "role": "healer"
+    },
+    {
+     "player": "rustlewind",
+     "character": "Pip",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "lowtide",
+     "character": "Isolde",
+     "spec": "Fire",
+     "role": "dps"
+    },
+    {
+     "player": "grimsby",
+     "character": "Grimsby",
+     "spec": "Fury",
+     "role": "dps"
+    },
+    {
+     "player": "wanderingstar",
+     "character": "Thessaly",
+     "spec": "Shadow",
+     "role": "dps"
+    },
+    {
+     "player": "mapleguard",
+     "character": "Ronan",
+     "spec": "Retribution",
+     "role": "dps"
+    },
+    {
+     "player": "bluebell",
+     "character": "Nessa",
+     "spec": "Survival",
+     "role": "dps"
+    },
+    {
+     "player": "smokestack",
+     "character": "Bram",
+     "spec": "Demonology",
+     "role": "dps"
+    },
+    {
+     "player": "kettledrum",
+     "character": "Ottilie",
+     "spec": "Combat",
+     "role": "dps"
+    },
+    {
+     "player": "slowfuse",
+     "character": "Fenwick",
+     "spec": "Arcane",
+     "role": "dps"
+    },
+    {
+     "player": null,
+     "pug": true,
+     "character": "Zelnar",
+     "spec": "Marksmanship",
+     "role": "dps"
+    },
+    {
+     "player": null,
+     "pug": true,
+     "character": "Korvash",
+     "spec": "Fury",
+     "role": "dps"
+    }
+   ],
+   "bosses": [
+    {
+     "boss": "Lucifron",
+     "attempts": 1,
+     "killedAt": "20:20",
+     "drops": [
+      {
+       "item": "Gauntlets of Might",
+       "quality": 4,
+       "winner": "ironkettle",
+       "character": "Dorrik",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 4
+      },
+      {
+       "item": "Choker of Enlightenment",
+       "quality": 4,
+       "winner": "wanderingstar",
+       "character": "Thessaly",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 10
+      }
+     ]
+    },
+    {
+     "boss": "Magmadar",
+     "attempts": 1,
+     "killedAt": "20:34",
+     "drops": [
+      {
+       "item": "Nightslayer Pants",
+       "quality": 4,
+       "winner": "kettledrum",
+       "character": "Ottilie",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 1
+      },
+      {
+       "item": "Medallion of Steadfast Might",
+       "quality": 4,
+       "winner": null,
+       "pug": true,
+       "character": "Korvash",
+       "type": "MS",
+       "plusBefore": 0,
+       "plusAfter": 1,
+       "contenders": 1
+      }
+     ]
+    },
+    {
+     "boss": "Gehennas",
+     "attempts": 1,
+     "killedAt": "20:45",
+     "drops": [
+      {
+       "item": "Gloves of Prophecy",
+       "quality": 4,
+       "winner": "velvetmoth",
+       "character": "Aelinwe",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 3
+      },
+      {
+       "item": "Nightslayer Gloves",
+       "quality": 4,
+       "winner": "kettledrum",
+       "character": "Ottilie",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Garr",
+     "attempts": 1,
+     "killedAt": "21:00",
+     "drops": [
+      {
+       "item": "Drillborer Disk",
+       "quality": 4,
+       "winner": "mossbeard",
+       "character": "Thrumgar",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      },
+      {
+       "item": "Felheart Horns",
+       "quality": 4,
+       "winner": "smokestack",
+       "character": "Bram",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 3
+      }
+     ]
+    },
+    {
+     "boss": "Shazzrah",
+     "attempts": 1,
+     "killedAt": "21:19",
+     "drops": [
+      {
+       "item": "Cenarion Gloves",
+       "quality": 4,
+       "winner": "sleepyowl",
+       "character": "Feyra",
+       "type": "MS",
+       "plusBefore": 4,
+       "plusAfter": 5,
+       "contenders": 1
+      },
+      {
+       "item": "Arcanist Gloves",
+       "quality": 4,
+       "winner": "candlewick",
+       "character": "Seren",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 4
+      }
+     ]
+    },
+    {
+     "boss": "Baron Geddon",
+     "attempts": 1,
+     "killedAt": "21:34",
+     "drops": [
+      {
+       "item": "Arcanist Mantle",
+       "quality": 4,
+       "winner": "quietember",
+       "character": "Corvane",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 4
+      },
+      {
+       "item": "Bindings of the Windseeker",
+       "quality": 5,
+       "winner": "mapleguard",
+       "character": "Ronan",
+       "type": "EX",
+       "note": "Legendary: awarded by the officers",
+       "plusBefore": 3,
+       "plusAfter": 3
+      }
+     ]
+    },
+    {
+     "boss": "Golemagg the Incinerator",
+     "attempts": 1,
+     "killedAt": "21:54",
+     "drops": [
+      {
+       "item": "Azuresong Mageblade",
+       "quality": 4,
+       "winner": "smokestack",
+       "character": "Bram",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 4
+      },
+      {
+       "item": "Blastershot Launcher",
+       "quality": 4,
+       "winner": "bluebell",
+       "character": "Nessa",
+       "type": "MS",
+       "plusBefore": 2,
+       "plusAfter": 3,
+       "contenders": 6
+      }
+     ]
+    },
+    {
+     "boss": "Sulfuron Harbinger",
+     "attempts": 1,
+     "killedAt": "22:14",
+     "drops": [
+      {
+       "item": "Pauldrons of Might",
+       "quality": 4,
+       "winner": "mossbeard",
+       "character": "Thrumgar",
+       "type": "MS",
+       "plusBefore": 4,
+       "plusAfter": 5,
+       "contenders": 3
+      },
+      {
+       "item": "Lawbringer Spaulders",
+       "quality": 4,
+       "winner": "lanternkeeper",
+       "character": "Brannoc",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      }
+     ]
+    },
+    {
+     "boss": "Majordomo Executus",
+     "attempts": 1,
+     "killedAt": "22:32",
+     "drops": [
+      {
+       "item": "Gloves of the Hypnotic Flame",
+       "quality": 4,
+       "winner": "slowfuse",
+       "character": "Fenwick",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 8
+      },
+      {
+       "item": "Cauterizing Band",
+       "quality": 4,
+       "winner": "oakenhearth",
+       "character": "Haldor",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 5
+      }
+     ]
+    },
+    {
+     "boss": "Ragnaros",
+     "attempts": 1,
+     "killedAt": "22:51",
+     "drops": [
+      {
+       "item": "Judgement Legplates",
+       "quality": 4,
+       "winner": "mapleguard",
+       "character": "Ronan",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 3
+      },
+      {
+       "item": "Leggings of Transcendence",
+       "quality": 4,
+       "winner": "wanderingstar",
+       "character": "Thessaly",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 3
+      },
+      {
+       "item": "Perdition's Blade",
+       "quality": 4,
+       "winner": "rustlewind",
+       "character": "Pip",
+       "type": "MS",
+       "plusBefore": 3,
+       "plusAfter": 4,
+       "contenders": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

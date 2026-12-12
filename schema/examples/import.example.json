@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "kind": "import",
+ "ackedSeq": 15,
+ "createdAt": 1765408800,
+ "players": [
+  {
+   "id": "p1",
+   "discord": "lanternkeeper"
+  },
+  {
+   "id": "p2",
+   "discord": "mossbeard"
+  },
+  {
+   "id": "p9",
+   "discord": "fernshadow"
+  }
+ ],
+ "characters": [
+  {
+   "name": "Brannoc",
+   "player": "p1",
+   "class": "PALADIN",
+   "mainSpec": {
+    "spec": "Holy",
+    "role": "healer"
+   },
+   "offSpecs": [
+    {
+     "spec": "Retribution",
+     "role": "dps"
+    }
+   ]
+  },
+  {
+   "name": "Thrumgar",
+   "player": "p2",
+   "class": "WARRIOR",
+   "mainSpec": {
+    "spec": "Protection",
+    "role": "tank"
+   },
+   "offSpecs": [
+    {
+     "spec": "Fury",
+     "role": "dps"
+    }
+   ]
+  },
+  {
+   "name": "Lysandre",
+   "player": "p9",
+   "class": "HUNTER",
+   "mainSpec": {
+    "spec": "Marksmanship",
+    "role": "dps"
+   },
+   "offSpecs": []
+  }
+ ],
+ "plusBase": {
+  "p1": 4,
+  "p2": 5,
+  "p9": 3,
+  "char:Copperfin": 0
+ },
+ "excluded": [
+  17204,
+  17182
+ ]
+}
