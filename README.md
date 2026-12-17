@@ -18,8 +18,8 @@ anyone with the link can check.
 
 ## Install
 
-Download the latest build from the repository's **Actions › Build** run (artifact
-`lbl-raid-attendance-windows`):
+Download the latest build from the repository's **`builds` branch** (every push to `main` replaces
+it), or from the latest **Actions › Build** run (artifact `lbl-raid-attendance-windows`):
 
 - `LBL Raid Attendance_<version>_x64-setup.exe`: installer for your Windows user (no admin rights).
 - `LBL Raid Attendance_<version>_x64_en-US.msi`: the same as an MSI.
