@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LBL Raid Attendance</title>
+<link rel="icon" href="teacup.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="side">
+  <div class="brand"><img src="teacup.png" alt=""><div><b>Low Battery Lounge</b><span>Raid attendance</span></div></div>
+  <nav id="nav" aria-label="Screens">
+    <button data-view="standings">Standings</button>
+    <button data-view="sheet">Sheet</button>
+    <button data-view="nights">Nights</button>
+    <button data-view="players">Players <span class="badge" id="unlinkedBadge" hidden></span></button>
+    <button data-view="import">Import</button>
+    <button data-view="publish">Publish</button>
+    <button data-view="settings">Settings</button>
+  </nav>
+  <div class="sidefoot">
+    <button id="undo" class="ghost" disabled>Undo last change</button>
+    <span id="saved" role="status"></span>
+  </div>
+</aside>
+
+<main id="main">
+
+<section id="v-standings" class="view">
+  <header class="vh"><h1>Standings</h1>
+    <div class="filters"><label>Window <select id="f-weeks"></select></label><label>Raid <select id="f-raid"></select></label></div>
+  </header>
+  <div class="figs" id="figs"></div>
+  <div class="tablewrap"><table class="grid" id="standings"></table></div>
+  <p class="empty" id="standingsEmpty" hidden>No nights yet. Paste an Attendwise export on the <a href="#" data-go="import">Import</a> screen.</p>
+</section>
+
+<section id="v-sheet" class="view">
+  <header class="vh"><h1>Sheet</h1>
+    <div class="filters"><label>Window <select id="s-weeks"></select></label><label>Raid <select id="s-raid"></select></label></div>
+  </header>
+  <p class="legend"><i class="st attended">A</i> attended <i class="st bench">B</i> bench <i class="st partial">P</i> partial <i class="st absent">·</i> absent or not there <i class="st late-dot">L</i> late</p>
+  <div class="tablewrap sheetwrap"><table class="sheet" id="sheet"></table></div>
+</section>
+
+<section id="v-nights" class="view">
+  <header class="vh"><h1>Nights</h1></header>
+  <div class="split">
+    <ul class="list" id="nightList"></ul>
+    <div id="nightDetail" class="detail"></div>
+  </div>
+</section>
+
+<section id="v-players" class="view">
+  <header class="vh"><h1>Players</h1>
+    <form class="filters" id="newPlayer"><input id="np-discord" placeholder="Discord handle" aria-label="New player's Discord handle" autocomplete="off"><select id="np-rank" aria-label="Rank"></select><button>Add player</button></form>
+  </header>
+  <div class="split players">
+    <div>
+      <h2>Characters to link <span class="count" id="unlinkedCount"></span></h2>
+      <p class="hint">Characters from imports that aren't linked to a player yet. Type the player's Discord handle and press Enter: a handle you've used before links to that player (alts and swaps), a new one adds the player. Mark PUGs so they stay out of the standings.</p>
+      <datalist id="handles"></datalist>
+      <ul class="list chars" id="unlinked"></ul>
+    </div>
+    <div>
+      <h2>Players <span class="count" id="playerCount"></span></h2>
+      <input id="p-search" type="search" placeholder="Find a player or character" aria-label="Find a player or character">
+      <ul class="list players" id="playerList"></ul>
+      <details class="more"><summary>PUGs and hidden characters</summary><ul class="list chars" id="pugList"></ul></details>
+    </div>
+  </div>
+</section>
+
+<section id="v-import" class="view">
+  <header class="vh"><h1>Import</h1></header>
+  <div class="split import">
+    <div>
+      <p class="hint">Paste an export, or drop or open a file. The app works out which addon it came from.</p>
+      <ul class="sources">
+        <li><b>Attendwise</b>: <code>/attend export</code>, Ctrl+A, Ctrl+C. A night already here is replaced by the newer export.</li>
+        <li><b>Gargul</b>: the loot export window. JSON is best (Settings › Exporting loot › Format: JSON): it carries item names. TMB and the default custom format work too. Awards are added once, however often you paste them.</li>
+        <li><b>LBL backup</b>: restores everything from a backup.</li>
+      </ul>
+      <div class="drop" id="drop">
+        <textarea id="paste" spellcheck="false" placeholder="Paste here" aria-label="Export to import"></textarea>
+        <div class="row"><label class="file">Open a file<input type="file" id="file" accept=".csv,.json,.txt,text/plain,application/json"></label><span id="detected" class="hint"></span></div>
+      </div>
+    </div>
+    <div>
+      <div id="preview" class="card" hidden></div>
+      <h2>Recent imports</h2>
+      <ul class="log" id="log"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="v-publish" class="view">
+  <header class="vh"><h1>Publish</h1></header>
+  <div class="cards">
+    <article class="card">
+      <h2>Online sheet</h2>
+      <p>The data for the guild's online attendance page. Copy it and paste it to Claude in the LBL chat; Claude updates the page.</p>
+      <p class="hint" id="viewerSize"></p>
+      <button id="copyViewer" class="primary">Copy online-sheet data</button>
+    </article>
+    <article class="card">
+      <h2>Discord</h2>
+      <p>Standings, or one night's attendance and loot, as a Discord message. Copy it, or post it straight to a channel through the webhook in Settings.</p>
+      <label class="stack">Message <select id="discordWhat"></select></label>
+      <pre id="discordPreview" class="msg"></pre>
+      <div class="row"><button id="copyDiscord">Copy message</button><button id="postDiscord" class="primary">Post to Discord</button></div>
+      <p class="hint" id="discordStatus" role="status"></p>
+    </article>
+    <article class="card">
+      <h2>Backup</h2>
+      <p>Everything is saved on this computer as you work, with a dated copy each day. Copy a backup to keep it elsewhere; paste it on the Import screen to restore.</p>
+      <p class="hint" id="dataDir"></p>
+      <div class="row"><button id="copyBackup">Copy backup</button><button id="openDir" hidden>Open data folder</button></div>
+    </article>
+  </div>
+</section>
+
+<section id="v-settings" class="view">
+  <header class="vh"><h1>Settings</h1></header>
+  <form id="settings" class="form">
+    <label>Guild name <input name="guild" autocomplete="off"></label>
+    <label>Ranks, highest first <input name="ranks" autocomplete="off"><small>Comma separated, as in game.</small></label>
+    <label>Officer ranks <input name="officerRanks" type="number" min="0" max="10"><small>How many of the top ranks count as officers (listed first on the online sheet).</small></label>
+    <label>Attendance window <select name="weeks"></select></label>
+    <label class="check"><input type="checkbox" name="benchCounts"> The bench counts as attended</label>
+    <label>Count each player from <select name="countFrom"><option value="window">Every night in the window</option><option value="first">Their first night (new raiders aren't penalised)</option></select></label>
+    <label>Discord webhook (optional) <input name="webhook" placeholder="https://discord.com/api/webhooks/…" autocomplete="off"><small>Discord › channel settings › Integrations › Webhooks › New webhook › Copy URL. Keep it private: anyone with it can post there.</small></label>
+    <div class="row"><button class="primary">Save settings</button><button type="button" id="testHook">Send a test message</button><span id="settingsStatus" class="hint" role="status"></span></div>
+  </form>
+</section>
+
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

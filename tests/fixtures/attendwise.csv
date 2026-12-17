@@ -1,0 +1,132 @@
+date,raid,player,class,status,minutes,late,left_early,bosses
+2026-12-09,Onyxia,Brannoc,PALADIN,attended,50,no,no,1
+2026-12-09,Onyxia,Thrumgar,WARRIOR,attended,45,no,no,1
+2026-12-09,Onyxia,Aelinwe,PRIEST,attended,46,no,no,1
+2026-12-09,Onyxia,Corvane,MAGE,bench,0,no,no,0
+2026-12-09,Onyxia,Oswin,WARRIOR,attended,44,no,yes,1
+2026-12-09,Onyxia,Dorrik,WARRIOR,absent,0,no,no,0
+2026-12-09,Onyxia,Feyra,DRUID,attended,42,no,no,1
+2026-12-09,Onyxia,Kestrel,ROGUE,attended,47,no,no,1
+2026-12-09,Onyxia,Lysandre,HUNTER,attended,51,no,no,1
+2026-12-09,Onyxia,Tobble,WARLOCK,attended,53,yes,no,1
+2026-12-09,Onyxia,Maerith,PRIEST,partial,24,no,no,0
+2026-12-09,Onyxia,Seren,MAGE,attended,55,no,no,1
+2026-12-09,Onyxia,Vexa,WARLOCK,attended,51,yes,no,1
+2026-12-09,Onyxia,Haldor,PALADIN,attended,54,no,no,1
+2026-12-09,Onyxia,Pip,ROGUE,attended,42,no,no,1
+2026-12-09,Onyxia,Ardyn,HUNTER,absent,0,no,no,0
+2026-12-09,Onyxia,Isolde,MAGE,attended,55,no,no,1
+2026-12-09,Onyxia,Grimsby,WARRIOR,attended,55,no,no,1
+2026-12-09,Onyxia,Elowen,DRUID,partial,17,no,no,0
+2026-12-09,Onyxia,Thessaly,PRIEST,attended,50,yes,yes,1
+2026-12-09,Onyxia,Ronan,PALADIN,attended,53,no,yes,1
+2026-12-09,Onyxia,Nessa,HUNTER,absent,0,no,no,0
+2026-12-09,Onyxia,Bram,WARLOCK,attended,51,no,no,1
+2026-12-09,Onyxia,Ottilie,ROGUE,attended,43,no,no,1
+2026-12-09,Onyxia,Fenwick,MAGE,absent,0,no,no,0
+2026-12-10,Hyjal,Brannoc,PALADIN,attended,182,no,no,5
+2026-12-10,Hyjal,Thrumgar,WARRIOR,attended,178,no,no,5
+2026-12-10,Hyjal,Aelinwe,PRIEST,attended,182,no,no,5
+2026-12-10,Hyjal,Corvane,MAGE,attended,177,no,no,5
+2026-12-10,Hyjal,Oswin,WARRIOR,attended,183,no,no,5
+2026-12-10,Hyjal,Dorrik,WARRIOR,attended,184,no,no,5
+2026-12-10,Hyjal,Feyra,DRUID,attended,184,no,no,5
+2026-12-10,Hyjal,Kestrel,ROGUE,absent,0,no,no,0
+2026-12-10,Hyjal,Lysandre,HUNTER,attended,177,no,no,5
+2026-12-10,Hyjal,Tobble,WARLOCK,attended,185,no,no,5
+2026-12-10,Hyjal,Maerith,PRIEST,attended,190,no,no,5
+2026-12-10,Hyjal,Seren,MAGE,partial,55,no,no,2
+2026-12-10,Hyjal,Vexa,WARLOCK,attended,178,yes,no,5
+2026-12-10,Hyjal,Haldor,PALADIN,absent,0,no,no,0
+2026-12-10,Hyjal,Pip,ROGUE,attended,184,no,no,5
+2026-12-10,Hyjal,Ardyn,HUNTER,attended,177,no,no,5
+2026-12-10,Hyjal,Isolde,MAGE,partial,78,no,no,2
+2026-12-10,Hyjal,Grimsby,WARRIOR,partial,45,no,no,2
+2026-12-10,Hyjal,Elowen,DRUID,attended,183,no,no,5
+2026-12-10,Hyjal,Thessaly,PRIEST,attended,183,no,no,5
+2026-12-10,Hyjal,Ronan,PALADIN,attended,179,yes,no,5
+2026-12-10,Hyjal,Nessa,HUNTER,attended,188,no,no,5
+2026-12-10,Hyjal,Bram,WARLOCK,attended,189,no,no,5
+2026-12-10,Hyjal,Ottilie,ROGUE,absent,0,no,no,0
+2026-12-10,Hyjal,Fenwick,MAGE,bench,0,no,no,0
+2026-12-10,Hyjal,Zelnar,HUNTER,attended,183,no,no,5
+2026-12-13,Barrow Deeps,Brannoc,PALADIN,attended,148,no,no,4
+2026-12-13,Barrow Deeps,Thrumgar,WARRIOR,attended,148,no,no,4
+2026-12-13,Barrow Deeps,Aelinwe,PRIEST,attended,140,no,no,4
+2026-12-13,Barrow Deeps,Corvane,MAGE,attended,146,no,no,4
+2026-12-13,Barrow Deeps,Oswin,WARRIOR,attended,148,no,no,4
+2026-12-13,Barrow Deeps,Dorrik,WARRIOR,absent,0,no,no,0
+2026-12-13,Barrow Deeps,Feyra,DRUID,attended,137,yes,no,4
+2026-12-13,Barrow Deeps,Kestrel,ROGUE,attended,148,no,no,4
+2026-12-13,Barrow Deeps,Lysandre,HUNTER,attended,139,no,no,4
+2026-12-13,Barrow Deeps,Tobble,WARLOCK,attended,137,no,no,4
+2026-12-13,Barrow Deeps,Morrow,WARLOCK,attended,139,yes,no,4
+2026-12-13,Barrow Deeps,Seren,MAGE,bench,0,no,no,0
+2026-12-13,Barrow Deeps,Vexa,WARLOCK,attended,145,no,no,4
+2026-12-13,Barrow Deeps,Haldor,PALADIN,absent,0,no,no,0
+2026-12-13,Barrow Deeps,Pip,ROGUE,attended,145,no,no,4
+2026-12-13,Barrow Deeps,Ardyn,HUNTER,attended,137,no,no,4
+2026-12-13,Barrow Deeps,Isolde,MAGE,attended,144,no,no,4
+2026-12-13,Barrow Deeps,Grimsby,WARRIOR,absent,0,no,no,0
+2026-12-13,Barrow Deeps,Elowen,DRUID,attended,137,no,no,4
+2026-12-13,Barrow Deeps,Thessaly,PRIEST,attended,138,no,no,4
+2026-12-13,Barrow Deeps,Ronan,PALADIN,attended,146,no,no,4
+2026-12-13,Barrow Deeps,Nessa,HUNTER,attended,149,no,no,4
+2026-12-13,Barrow Deeps,Bram,WARLOCK,absent,0,no,no,0
+2026-12-13,Barrow Deeps,Ottilie,ROGUE,absent,0,no,no,0
+2026-12-13,Barrow Deeps,Fenwick,MAGE,attended,141,no,no,4
+2026-12-13,Barrow Deeps,Quillon,ROGUE,bench,0,no,no,0
+2026-12-13,Barrow Deeps,Korvash,WARRIOR,attended,150,no,no,4
+2026-12-14,Onyxia,Brannoc,PALADIN,attended,53,no,no,1
+2026-12-14,Onyxia,Thrumgar,WARRIOR,attended,53,no,no,1
+2026-12-14,Onyxia,Aelinwe,PRIEST,attended,55,no,no,1
+2026-12-14,Onyxia,Corvane,MAGE,attended,43,no,no,1
+2026-12-14,Onyxia,Oswin,WARRIOR,partial,18,no,no,0
+2026-12-14,Onyxia,Dorrik,WARRIOR,attended,48,no,no,1
+2026-12-14,Onyxia,Feyra,DRUID,partial,12,no,no,0
+2026-12-14,Onyxia,Kestrel,ROGUE,attended,55,no,no,1
+2026-12-14,Onyxia,Lysandre,HUNTER,partial,18,no,no,0
+2026-12-14,Onyxia,Tobble,WARLOCK,attended,48,no,no,1
+2026-12-14,Onyxia,Maerith,PRIEST,absent,0,no,no,0
+2026-12-14,Onyxia,Seren,MAGE,absent,0,no,no,0
+2026-12-14,Onyxia,Vexa,WARLOCK,attended,51,no,no,1
+2026-12-14,Onyxia,Haldor,PALADIN,attended,49,no,no,1
+2026-12-14,Onyxia,Pip,ROGUE,attended,41,no,no,1
+2026-12-14,Onyxia,Ardyn,HUNTER,partial,13,no,no,0
+2026-12-14,Onyxia,Isolde,MAGE,attended,42,no,no,1
+2026-12-14,Onyxia,Grimsby,WARRIOR,bench,0,no,no,0
+2026-12-14,Onyxia,Elowen,DRUID,attended,49,no,no,1
+2026-12-14,Onyxia,Thessaly,PRIEST,partial,24,no,no,0
+2026-12-14,Onyxia,Ronan,PALADIN,attended,42,no,no,1
+2026-12-14,Onyxia,Nessa,HUNTER,attended,44,no,yes,1
+2026-12-14,Onyxia,Bram,WARLOCK,attended,47,no,no,1
+2026-12-14,Onyxia,Ottilie,ROGUE,partial,25,no,no,0
+2026-12-14,Onyxia,Fenwick,MAGE,attended,43,no,no,1
+2026-12-14,Onyxia,Quillon,ROGUE,attended,42,no,no,1
+2026-12-16,Hyjal,Brannoc,PALADIN,attended,183,no,no,5
+2026-12-16,Hyjal,Thrumgar,WARRIOR,attended,190,no,no,5
+2026-12-16,Hyjal,Aelinwe,PRIEST,attended,189,yes,no,5
+2026-12-16,Hyjal,Corvane,MAGE,attended,183,no,no,5
+2026-12-16,Hyjal,Oswin,WARRIOR,absent,0,no,no,0
+2026-12-16,Hyjal,Dorrik,WARRIOR,partial,71,no,no,2
+2026-12-16,Hyjal,Feyra,DRUID,attended,189,no,no,5
+2026-12-16,Hyjal,Kestrel,ROGUE,attended,181,no,no,5
+2026-12-16,Hyjal,Lysandre,HUNTER,attended,178,no,yes,5
+2026-12-16,Hyjal,Tobble,WARLOCK,attended,188,no,no,5
+2026-12-16,Hyjal,Maerith,PRIEST,attended,182,no,no,5
+2026-12-16,Hyjal,Seren,MAGE,absent,0,no,no,0
+2026-12-16,Hyjal,Vexa,WARLOCK,attended,190,no,no,5
+2026-12-16,Hyjal,Haldor,PALADIN,attended,177,no,no,5
+2026-12-16,Hyjal,Pip,ROGUE,attended,189,no,no,5
+2026-12-16,Hyjal,Ardyn,HUNTER,attended,179,no,no,5
+2026-12-16,Hyjal,Isolde,MAGE,attended,181,no,no,5
+2026-12-16,Hyjal,Grimsby,WARRIOR,absent,0,no,no,0
+2026-12-16,Hyjal,Elowen,DRUID,attended,178,no,no,5
+2026-12-16,Hyjal,Thessaly,PRIEST,attended,186,no,no,5
+2026-12-16,Hyjal,Ronan,PALADIN,attended,180,no,no,5
+2026-12-16,Hyjal,Nessa,HUNTER,partial,42,no,no,2
+2026-12-16,Hyjal,Bram,WARLOCK,partial,70,no,no,2
+2026-12-16,Hyjal,Ottilie,ROGUE,attended,183,no,no,5
+2026-12-16,Hyjal,Fenwick,MAGE,attended,180,no,no,5
+2026-12-16,Hyjal,Quillon,ROGUE,bench,0,no,no,0
+2026-12-16,Hyjal,Zelnar,HUNTER,attended,176,yes,no,5

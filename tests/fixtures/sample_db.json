@@ -1,0 +1,1586 @@
+{
+ "v": 1,
+ "players": {
+  "pmxryeghh0": {
+   "id": "pmxryeghh0",
+   "discord": "lanternkeeper",
+   "rankIndex": 0,
+   "note": ""
+  },
+  "pmxryeghh1": {
+   "id": "pmxryeghh1",
+   "discord": "mossbeard",
+   "rankIndex": 1,
+   "note": ""
+  },
+  "pmxryeghh2": {
+   "id": "pmxryeghh2",
+   "discord": "velvetmoth",
+   "rankIndex": 1,
+   "note": ""
+  },
+  "pmxryeghh3": {
+   "id": "pmxryeghh3",
+   "discord": "quietember",
+   "rankIndex": 1,
+   "note": ""
+  },
+  "pmxryeghh4": {
+   "id": "pmxryeghh4",
+   "discord": "teacupknight",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghh5": {
+   "id": "pmxryeghh5",
+   "discord": "ironkettle",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghh6": {
+   "id": "pmxryeghh6",
+   "discord": "sleepyowl",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghh7": {
+   "id": "pmxryeghh7",
+   "discord": "nightjar",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghh8": {
+   "id": "pmxryeghh8",
+   "discord": "fernshadow",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghh9": {
+   "id": "pmxryeghh9",
+   "discord": "bramblejack",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghha": {
+   "id": "pmxryeghha",
+   "discord": "hollowpine",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhb": {
+   "id": "pmxryeghhb",
+   "discord": "candlewick",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhc": {
+   "id": "pmxryeghhc",
+   "discord": "duskvane",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhd": {
+   "id": "pmxryeghhd",
+   "discord": "oakenhearth",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhe": {
+   "id": "pmxryeghhe",
+   "discord": "rustlewind",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhf": {
+   "id": "pmxryeghhf",
+   "discord": "copperfinch",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhg": {
+   "id": "pmxryeghhg",
+   "discord": "lowtide",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhh": {
+   "id": "pmxryeghhh",
+   "discord": "grimsby",
+   "rankIndex": 3,
+   "note": ""
+  },
+  "pmxryeghhi": {
+   "id": "pmxryeghhi",
+   "discord": "sunpetal",
+   "rankIndex": 2,
+   "note": ""
+  },
+  "pmxryeghhj": {
+   "id": "pmxryeghhj",
+   "discord": "wanderingstar",
+   "rankIndex": 3,
+   "note": ""
+  },
+  "pmxryeghhk": {
+   "id": "pmxryeghhk",
+   "discord": "mapleguard",
+   "rankIndex": 3,
+   "note": ""
+  },
+  "pmxryeghhl": {
+   "id": "pmxryeghhl",
+   "discord": "bluebell",
+   "rankIndex": 3,
+   "note": ""
+  },
+  "pmxryeghhm": {
+   "id": "pmxryeghhm",
+   "discord": "smokestack",
+   "rankIndex": 3,
+   "note": ""
+  },
+  "pmxryeghhn": {
+   "id": "pmxryeghhn",
+   "discord": "kettledrum",
+   "rankIndex": 4,
+   "note": ""
+  },
+  "pmxryeghho": {
+   "id": "pmxryeghho",
+   "discord": "slowfuse",
+   "rankIndex": 4,
+   "note": ""
+  }
+ },
+ "characters": {
+  "brannoc": {
+   "name": "Brannoc",
+   "class": "PALADIN",
+   "player": "pmxryeghh0",
+   "pug": false,
+   "hidden": false
+  },
+  "thrumgar": {
+   "name": "Thrumgar",
+   "class": "WARRIOR",
+   "player": "pmxryeghh1",
+   "pug": false,
+   "hidden": false
+  },
+  "aelinwe": {
+   "name": "Aelinwe",
+   "class": "PRIEST",
+   "player": "pmxryeghh2",
+   "pug": false,
+   "hidden": false
+  },
+  "corvane": {
+   "name": "Corvane",
+   "class": "MAGE",
+   "player": "pmxryeghh3",
+   "pug": false,
+   "hidden": false
+  },
+  "oswin": {
+   "name": "Oswin",
+   "class": "WARRIOR",
+   "player": "pmxryeghh4",
+   "pug": false,
+   "hidden": false
+  },
+  "dorrik": {
+   "name": "Dorrik",
+   "class": "WARRIOR",
+   "player": "pmxryeghh5",
+   "pug": false,
+   "hidden": false
+  },
+  "feyra": {
+   "name": "Feyra",
+   "class": "DRUID",
+   "player": "pmxryeghh6",
+   "pug": false,
+   "hidden": false
+  },
+  "kestrel": {
+   "name": "Kestrel",
+   "class": "ROGUE",
+   "player": "pmxryeghh7",
+   "pug": false,
+   "hidden": false
+  },
+  "lysandre": {
+   "name": "Lysandre",
+   "class": "HUNTER",
+   "player": "pmxryeghh8",
+   "pug": false,
+   "hidden": false
+  },
+  "tobble": {
+   "name": "Tobble",
+   "class": "WARLOCK",
+   "player": "pmxryeghh9",
+   "pug": false,
+   "hidden": false
+  },
+  "maerith": {
+   "name": "Maerith",
+   "class": "PRIEST",
+   "player": "pmxryeghha",
+   "pug": false,
+   "hidden": false
+  },
+  "seren": {
+   "name": "Seren",
+   "class": "MAGE",
+   "player": "pmxryeghhb",
+   "pug": false,
+   "hidden": false
+  },
+  "vexa": {
+   "name": "Vexa",
+   "class": "WARLOCK",
+   "player": "pmxryeghhc",
+   "pug": false,
+   "hidden": false
+  },
+  "haldor": {
+   "name": "Haldor",
+   "class": "PALADIN",
+   "player": "pmxryeghhd",
+   "pug": false,
+   "hidden": false
+  },
+  "pip": {
+   "name": "Pip",
+   "class": "ROGUE",
+   "player": "pmxryeghhe",
+   "pug": false,
+   "hidden": false
+  },
+  "ardyn": {
+   "name": "Ardyn",
+   "class": "HUNTER",
+   "player": "pmxryeghhf",
+   "pug": false,
+   "hidden": false
+  },
+  "isolde": {
+   "name": "Isolde",
+   "class": "MAGE",
+   "player": "pmxryeghhg",
+   "pug": false,
+   "hidden": false
+  },
+  "grimsby": {
+   "name": "Grimsby",
+   "class": "WARRIOR",
+   "player": "pmxryeghhh",
+   "pug": false,
+   "hidden": false
+  },
+  "elowen": {
+   "name": "Elowen",
+   "class": "DRUID",
+   "player": "pmxryeghhi",
+   "pug": false,
+   "hidden": false
+  },
+  "thessaly": {
+   "name": "Thessaly",
+   "class": "PRIEST",
+   "player": "pmxryeghhj",
+   "pug": false,
+   "hidden": false
+  },
+  "ronan": {
+   "name": "Ronan",
+   "class": "PALADIN",
+   "player": "pmxryeghhk",
+   "pug": false,
+   "hidden": false
+  },
+  "nessa": {
+   "name": "Nessa",
+   "class": "HUNTER",
+   "player": "pmxryeghhl",
+   "pug": false,
+   "hidden": false
+  },
+  "bram": {
+   "name": "Bram",
+   "class": "WARLOCK",
+   "player": "pmxryeghhm",
+   "pug": false,
+   "hidden": false
+  },
+  "ottilie": {
+   "name": "Ottilie",
+   "class": "ROGUE",
+   "player": "pmxryeghhn",
+   "pug": false,
+   "hidden": false
+  },
+  "fenwick": {
+   "name": "Fenwick",
+   "class": "MAGE",
+   "player": "pmxryeghho",
+   "pug": false,
+   "hidden": false
+  },
+  "zelnar": {
+   "name": "Zelnar",
+   "class": "HUNTER",
+   "player": null,
+   "pug": true,
+   "hidden": false
+  },
+  "morrow": {
+   "name": "Morrow",
+   "class": "WARLOCK",
+   "player": "pmxryeghha",
+   "pug": false,
+   "hidden": false
+  },
+  "quillon": {
+   "name": "Quillon",
+   "class": "ROGUE",
+   "player": null,
+   "pug": false,
+   "hidden": false
+  },
+  "korvash": {
+   "name": "Korvash",
+   "class": "WARRIOR",
+   "player": null,
+   "pug": true,
+   "hidden": false
+  }
+ },
+ "nights": {
+  "2026-12-09|Onyxia": {
+   "date": "2026-12-09",
+   "raid": "Onyxia",
+   "importedAt": 1797535795442,
+   "rows": {
+    "Brannoc": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 50,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Thrumgar": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 45,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Aelinwe": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 46,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Corvane": {
+     "status": "bench",
+     "class": "MAGE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Oswin": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 44,
+     "late": false,
+     "early": true,
+     "bosses": 1
+    },
+    "Dorrik": {
+     "status": "absent",
+     "class": "WARRIOR",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Feyra": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 42,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Kestrel": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 47,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Lysandre": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 51,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Tobble": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 53,
+     "late": true,
+     "early": false,
+     "bosses": 1
+    },
+    "Maerith": {
+     "status": "partial",
+     "class": "PRIEST",
+     "minutes": 24,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Seren": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 55,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Vexa": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 51,
+     "late": true,
+     "early": false,
+     "bosses": 1
+    },
+    "Haldor": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 54,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Pip": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 42,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Ardyn": {
+     "status": "absent",
+     "class": "HUNTER",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Isolde": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 55,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Grimsby": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 55,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Elowen": {
+     "status": "partial",
+     "class": "DRUID",
+     "minutes": 17,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Thessaly": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 50,
+     "late": true,
+     "early": true,
+     "bosses": 1
+    },
+    "Ronan": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 53,
+     "late": false,
+     "early": true,
+     "bosses": 1
+    },
+    "Nessa": {
+     "status": "absent",
+     "class": "HUNTER",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Bram": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 51,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Ottilie": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 43,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Fenwick": {
+     "status": "absent",
+     "class": "MAGE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    }
+   }
+  },
+  "2026-12-10|Hyjal": {
+   "date": "2026-12-10",
+   "raid": "Hyjal",
+   "importedAt": 1797535795442,
+   "rows": {
+    "Brannoc": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 182,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Thrumgar": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 178,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Aelinwe": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 182,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Corvane": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 177,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Oswin": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Dorrik": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 184,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Feyra": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 184,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Kestrel": {
+     "status": "absent",
+     "class": "ROGUE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Lysandre": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 177,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Tobble": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 185,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Maerith": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 190,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Seren": {
+     "status": "partial",
+     "class": "MAGE",
+     "minutes": 55,
+     "late": false,
+     "early": false,
+     "bosses": 2
+    },
+    "Vexa": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 178,
+     "late": true,
+     "early": false,
+     "bosses": 5
+    },
+    "Haldor": {
+     "status": "absent",
+     "class": "PALADIN",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Pip": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 184,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Ardyn": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 177,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Isolde": {
+     "status": "partial",
+     "class": "MAGE",
+     "minutes": 78,
+     "late": false,
+     "early": false,
+     "bosses": 2
+    },
+    "Grimsby": {
+     "status": "partial",
+     "class": "WARRIOR",
+     "minutes": 45,
+     "late": false,
+     "early": false,
+     "bosses": 2
+    },
+    "Elowen": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Thessaly": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Ronan": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 179,
+     "late": true,
+     "early": false,
+     "bosses": 5
+    },
+    "Nessa": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 188,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Bram": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 189,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Ottilie": {
+     "status": "absent",
+     "class": "ROGUE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Fenwick": {
+     "status": "bench",
+     "class": "MAGE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Zelnar": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    }
+   }
+  },
+  "2026-12-13|Barrow Deeps": {
+   "date": "2026-12-13",
+   "raid": "Barrow Deeps",
+   "importedAt": 1797535795442,
+   "rows": {
+    "Brannoc": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 148,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Thrumgar": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 148,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Aelinwe": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 140,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Corvane": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 146,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Oswin": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 148,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Dorrik": {
+     "status": "absent",
+     "class": "WARRIOR",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Feyra": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 137,
+     "late": true,
+     "early": false,
+     "bosses": 4
+    },
+    "Kestrel": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 148,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Lysandre": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 139,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Tobble": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 137,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Morrow": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 139,
+     "late": true,
+     "early": false,
+     "bosses": 4
+    },
+    "Seren": {
+     "status": "bench",
+     "class": "MAGE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Vexa": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 145,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Haldor": {
+     "status": "absent",
+     "class": "PALADIN",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Pip": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 145,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Ardyn": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 137,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Isolde": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 144,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Grimsby": {
+     "status": "absent",
+     "class": "WARRIOR",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Elowen": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 137,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Thessaly": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 138,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Ronan": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 146,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Nessa": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 149,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Bram": {
+     "status": "absent",
+     "class": "WARLOCK",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Ottilie": {
+     "status": "absent",
+     "class": "ROGUE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Fenwick": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 141,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    },
+    "Quillon": {
+     "status": "bench",
+     "class": "ROGUE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Korvash": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 150,
+     "late": false,
+     "early": false,
+     "bosses": 4
+    }
+   }
+  },
+  "2026-12-14|Onyxia": {
+   "date": "2026-12-14",
+   "raid": "Onyxia",
+   "importedAt": 1797535795442,
+   "rows": {
+    "Brannoc": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 53,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Thrumgar": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 53,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Aelinwe": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 55,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Corvane": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 43,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Oswin": {
+     "status": "partial",
+     "class": "WARRIOR",
+     "minutes": 18,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Dorrik": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 48,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Feyra": {
+     "status": "partial",
+     "class": "DRUID",
+     "minutes": 12,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Kestrel": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 55,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Lysandre": {
+     "status": "partial",
+     "class": "HUNTER",
+     "minutes": 18,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Tobble": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 48,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Maerith": {
+     "status": "absent",
+     "class": "PRIEST",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Seren": {
+     "status": "absent",
+     "class": "MAGE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Vexa": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 51,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Haldor": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 49,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Pip": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 41,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Ardyn": {
+     "status": "partial",
+     "class": "HUNTER",
+     "minutes": 13,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Isolde": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 42,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Grimsby": {
+     "status": "bench",
+     "class": "WARRIOR",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Elowen": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 49,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Thessaly": {
+     "status": "partial",
+     "class": "PRIEST",
+     "minutes": 24,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Ronan": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 42,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Nessa": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 44,
+     "late": false,
+     "early": true,
+     "bosses": 1
+    },
+    "Bram": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 47,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Ottilie": {
+     "status": "partial",
+     "class": "ROGUE",
+     "minutes": 25,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Fenwick": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 43,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    },
+    "Quillon": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 42,
+     "late": false,
+     "early": false,
+     "bosses": 1
+    }
+   }
+  },
+  "2026-12-16|Hyjal": {
+   "date": "2026-12-16",
+   "raid": "Hyjal",
+   "importedAt": 1797535795442,
+   "rows": {
+    "Brannoc": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Thrumgar": {
+     "status": "attended",
+     "class": "WARRIOR",
+     "minutes": 190,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Aelinwe": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 189,
+     "late": true,
+     "early": false,
+     "bosses": 5
+    },
+    "Corvane": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Oswin": {
+     "status": "absent",
+     "class": "WARRIOR",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Dorrik": {
+     "status": "partial",
+     "class": "WARRIOR",
+     "minutes": 71,
+     "late": false,
+     "early": false,
+     "bosses": 2
+    },
+    "Feyra": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 189,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Kestrel": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 181,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Lysandre": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 178,
+     "late": false,
+     "early": true,
+     "bosses": 5
+    },
+    "Tobble": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 188,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Maerith": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 182,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Seren": {
+     "status": "absent",
+     "class": "MAGE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Vexa": {
+     "status": "attended",
+     "class": "WARLOCK",
+     "minutes": 190,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Haldor": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 177,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Pip": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 189,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Ardyn": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 179,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Isolde": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 181,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Grimsby": {
+     "status": "absent",
+     "class": "WARRIOR",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Elowen": {
+     "status": "attended",
+     "class": "DRUID",
+     "minutes": 178,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Thessaly": {
+     "status": "attended",
+     "class": "PRIEST",
+     "minutes": 186,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Ronan": {
+     "status": "attended",
+     "class": "PALADIN",
+     "minutes": 180,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Nessa": {
+     "status": "partial",
+     "class": "HUNTER",
+     "minutes": 42,
+     "late": false,
+     "early": false,
+     "bosses": 2
+    },
+    "Bram": {
+     "status": "partial",
+     "class": "WARLOCK",
+     "minutes": 70,
+     "late": false,
+     "early": false,
+     "bosses": 2
+    },
+    "Ottilie": {
+     "status": "attended",
+     "class": "ROGUE",
+     "minutes": 183,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Fenwick": {
+     "status": "attended",
+     "class": "MAGE",
+     "minutes": 180,
+     "late": false,
+     "early": false,
+     "bosses": 5
+    },
+    "Quillon": {
+     "status": "bench",
+     "class": "ROGUE",
+     "minutes": 0,
+     "late": false,
+     "early": false,
+     "bosses": 0
+    },
+    "Zelnar": {
+     "status": "attended",
+     "class": "HUNTER",
+     "minutes": 176,
+     "late": true,
+     "early": false,
+     "bosses": 5
+    }
+   }
+  }
+ },
+ "loot": {
+  "c2026120900000000000": {
+   "date": "2026-12-09",
+   "time": "20:41",
+   "character": "Isolde",
+   "itemId": 18813,
+   "item": "Ring of Binding",
+   "quality": 4,
+   "os": true,
+   "sr": false,
+   "rollType": "+1",
+   "checksum": "c2026120900000000000",
+   "source": "gargul",
+   "key": "c2026120900000000000"
+  },
+  "c2026120910000000000": {
+   "date": "2026-12-09",
+   "time": "20:43",
+   "character": "Kestrel",
+   "itemId": 16955,
+   "item": "Judgement Crown",
+   "quality": 4,
+   "os": false,
+   "sr": false,
+   "rollType": "+1",
+   "checksum": "c2026120910000000000",
+   "source": "gargul",
+   "key": "c2026120910000000000"
+  },
+  "c2026120920000000000": {
+   "date": "2026-12-09",
+   "time": "20:45",
+   "character": "Isolde",
+   "itemId": 16963,
+   "item": "Helm of Wrath",
+   "quality": 4,
+   "os": false,
+   "sr": false,
+   "rollType": "+1",
+   "checksum": "c2026120920000000000",
+   "source": "gargul",
+   "key": "c2026120920000000000"
+  },
+  "c2026120930000000000": {
+   "date": "2026-12-09",
+   "time": "20:48",
+   "character": "Disenchanted",
+   "itemId": 16921,
+   "item": "Halo of Transcendence",
+   "quality": 4,
+   "os": false,
+   "sr": false,
+   "rollType": "MS",
+   "checksum": "c2026120930000000000",
+   "source": "gargul",
+   "key": "c2026120930000000000"
+  },
+  "c2026121400000000000": {
+   "date": "2026-12-14",
+   "time": "20:41",
+   "character": "Elowen",
+   "itemId": 17068,
+   "item": "Deathbringer",
+   "quality": 4,
+   "os": true,
+   "sr": false,
+   "rollType": "OS",
+   "checksum": "c2026121400000000000",
+   "source": "gargul",
+   "key": "c2026121400000000000"
+  },
+  "c2026121410000000000": {
+   "date": "2026-12-14",
+   "time": "20:43",
+   "character": "Thessaly",
+   "itemId": 16955,
+   "item": "Judgement Crown",
+   "quality": 4,
+   "os": false,
+   "sr": false,
+   "rollType": "MS",
+   "checksum": "c2026121410000000000",
+   "source": "gargul",
+   "key": "c2026121410000000000"
+  },
+  "c2026121420000000000": {
+   "date": "2026-12-14",
+   "time": "20:45",
+   "character": "Lysandre",
+   "itemId": 17064,
+   "item": "Shard of the Scale",
+   "quality": 4,
+   "os": false,
+   "sr": false,
+   "rollType": "MS",
+   "checksum": "c2026121420000000000",
+   "source": "gargul",
+   "key": "c2026121420000000000"
+  },
+  "c2026121430000000000": {
+   "date": "2026-12-14",
+   "time": "20:47",
+   "character": "Disenchanted",
+   "itemId": 16921,
+   "item": "Halo of Transcendence",
+   "quality": 4,
+   "os": false,
+   "sr": false,
+   "rollType": "MS",
+   "checksum": "c2026121430000000000",
+   "source": "gargul",
+   "key": "c2026121430000000000"
+  }
+ },
+ "log": [
+  {
+   "at": 1797535795442,
+   "kind": "attendwise",
+   "summary": "Attendwise attendance CSV: 5 new nights, 0 updated; 29 new characters"
+  },
+  {
+   "at": 1797535795445,
+   "kind": "gargul-json",
+   "summary": "Gargul loot export (JSON): 8 new awards, 0 already known"
+  }
+ ],
+ "settings": {
+  "guild": "Low Battery Lounge",
+  "ranks": [
+   "Guild Master",
+   "Officer",
+   "Raider",
+   "Member",
+   "Trial"
+  ],
+  "officerRanks": 2,
+  "weeks": 8,
+  "benchCounts": true,
+  "countFrom": "window",
+  "webhook": ""
+ }
+}

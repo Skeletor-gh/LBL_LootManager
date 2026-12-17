@@ -1,59 +1,54 @@
-# LBL Loot Manager: notes for working on this repository
+# LBL Raid Attendance: notes for working on this repository
 
-An internal loot tool for the guild **Low Battery Lounge** on World of Warcraft: **Forever** (interface
-`16001`, client 1.60.x): main spec over off spec, +1. Not published on CurseForge. The owner's design
-doc is *MS>OS+1 loot system: design proposal* (a Claude Doc); `docs/RULES.md` and `docs/FORMAT.md` are
-the reference the code is built and tested against. When a rule changes, `docs/RULES.md` changes first.
+An internal attendance tracker for the guild **Low Battery Lounge** on World of Warcraft: **Forever**.
+On 17 Dec 2026 the owner scrapped the earlier loot manager (an in-game addon manages the loot now);
+this repository (still named `LBL_LootManager`) is the attendance tracker. Not a CurseForge project.
 
 ## Parts
 
-- `addon/LBL_LootManager/`: the WoW addon (stage 3). Listed under the **Skeletor** category like the
-  owner's other addons (`## X-Category: Skeletor`, `## Category: Skeletor`). Slash command **`/lbl`**.
-- `app/`: the Windows app, **Tauri** (stage 5). Review only: paste in, link, check, copy out.
-- `viewer/`: the read-only web ledger, published as a Claude artifact
-  (https://claude.ai/artifact/MRJ9bUko8LMbUnkbfABXjN, shared publicly by the owner). Its `data.json`
-  follows `schema/viewer.schema.json`; it is refreshed when the owner pastes the app's viewer data.
-- `schema/`, `tools/lblstring.py`, `tests/`: the formats, the reference codec and their tests.
-- `art/`: the guild crest (cleaned to transparency), the teacup icon for small sizes, TGA icons for
-  the addon, `lbl.ico` for the app. Internal use, so the Alliance crest on them stays.
+- `app/ui/`: the Windows app's interface, plain HTML/CSS/JS (no build step). `core.js` holds every
+  data rule (parsers, merge, standings, exports, Discord text) and has no DOM, so Node tests it.
+  `app.js` is the screens; it falls back to localStorage when not inside the Windows app, so the UI
+  can be tested in a browser.
+- `app/src-tauri/`: the Tauri 2 shell. Commands: `load_db`, `save_db` (atomic write + one backup per
+  day, 60 kept), `data_dir`, `open_data_dir`, `post_webhook` (Discord only, no pings,
+  `allowed_mentions.parse = []`).
+- `viewer/`: the online sheet, published as a public Claude artifact
+  (https://claude.ai/artifact/MRJ9bUko8LMbUnkbfABXjN). Its `data.json` is the app's
+  "Copy online-sheet data" (`schema: 2`, `kind: "lbl-attendance"`); the owner pastes it to Claude,
+  who republishes `data.json`.
+- `tests/`: `node --test`; fixtures from `tools/make_sample.mjs` (invented sample data).
+- `art/`: the guild crest (cleaned), the teacup icon, icons. Internal use, so the Alliance crest stays.
 
-## The owner's decisions (Dec 2026)
+## Imports (detected by `core.detect`)
 
-- **The addon does the heavy lifting; the loot master's input is minimal**: `!roll [item]`, `!close`,
-  `!undo`. The Windows app reviews.
-- **Copy and paste, no files**: `!LBL:<v>:<kind>:<adler32>!` + LibDeflate raw DEFLATE + EncodeForPrint
-  (WeakAuras style). LibDeflate is the addon's only library. SavedVariables is only a safety net.
-- **No guild notes.** Guild ranks come from the game; the app links characters to players.
-- +1 per player (Discord handle); characters kept for swaps. Off-spec wins add no +1.
-- `/roll 100` main spec, `/roll 99` off spec, counted only between `!roll` and `!close`. Ties: the
-  addon asks the tied to reroll (raid chat or raid warning, a setting).
-- Exclusions: legendaries always, plus an optional list (BoE default still open).
-- PUGs: roll after guild main spec (proposed default, a setting); night-only +1; not in standings.
-- One loot master, no backup (an accepted single point of failure).
-- Forever has master loot and need-before-greed; drops trade until equipped.
-- Discord: the app prepares a copy-and-paste summary (no webhook).
-- **Open:** the +1 reset (raid night, lockout or phase) is parked.
-- **MIT everywhere.**
+- **Attendwise** CSV (`/attend export`): `date,raid,player,class,status,minutes,late,left_early,bosses`;
+  status attended | bench | partial | absent; class is the English token (WARRIOR). Raid names are
+  Attendwise's short names (Onyxia, Hyjal, Barrow Deeps). A night (date|raid) is replaced on re-import.
+- **Gargul** loot: JSON (raw AwardHistory: timestamp, itemID, itemLink, awardedTo, OS, SR, checksum),
+  TMB CSV (`dateTime,character,itemID,offspec,id`, id = checksum) or the default custom format
+  (`@ID;@DATE @TIME;@WINNER`). Realms stripped; `_disenchanted` becomes "Disenchanted". Added once each.
+- **LBL backup** (`kind: "lbl-attendance-backup"`): restores the whole database.
 
-## Conventions (shared with the owner's sister addons: By the Fire, Skeletor's Ecologies)
+## The owner's decisions
 
-- One global table for the addon, plus its SavedVariables; a test fails on any other global (taint).
-- Everything from an event, a timer or a click goes through a SafeCall; errors to a Diagnostics log,
-  never a pop-up. Options declared once in a Config array.
-- Secret values: read game booleans through a safe Bool/Try, strings and numbers through
-  SafeString/SafeNumber. Nothing visible on a flight path.
-- Tests run on a mock client in plain Lua 5.3 (`lua5.3` or `texlua`), in CI on every push.
+- Lives on Windows; data stays local; exports from Attendwise and Gargul; online sheet via the
+  Claude artifact; Discord optional (copy text, or post through a webhook set in Settings).
+- Characters are linked to players by **Discord handle** in the app (no guild notes).
+- One officer runs the app. **MIT everywhere.**
+
+## Conventions
+
+- Escape every value that reaches HTML (`esc`); the viewer uses textContent or escapes too.
+- Every change in the app goes through `change()` (undo step, save, redraw).
 - Commits: author `Skeletor-gh`, email `noreply@anthropic.com`
-  (`git -c user.name="Skeletor-gh" -c user.email="noreply@anthropic.com" commit ...`), as in the
-  sister repos. Never share the owner's email with external services.
+  (`git -c user.name="Skeletor-gh" -c user.email="noreply@anthropic.com" commit ...`). Never share
+  the owner's email with external services.
+- Versions: `app/src-tauri/tauri.conf.json` and `Cargo.toml` carry the version; note it in
+  `CHANGELOG.md`. The owner creates tags (the session proxy blocks pushing tags).
 
-## Tests
+## Build
 
-`python3 tests/test_codec.py` (with `lua5.3` or `texlua`: cross-checks LibDeflate, vendored unmodified in
-`addon/LBL_LootManager/Libs/LibDeflate/` at 1.0.2, against `tools/lblstring.py`) and
-`python3 tests/test_schemas.py` (needs `jsonschema`). CI runs both on every push.
-
-## Versioning
-
-0.x versions are GitHub-only test versions. A release: add it to `CHANGELOG.md` (top), run the tests,
-commit, push to `main`. The owner creates the tag `v<version>` (the session proxy blocks pushing tags).
+GitHub Actions (`.github/workflows/build.yml`): Node tests, then `npx tauri build` on windows-latest;
+artifact `lbl-raid-attendance-windows` holds the NSIS installer, the MSI and a portable exe. This
+sandbox can't fetch the Windows Rust target, so Rust changes are verified by that CI run.
