@@ -33,6 +33,14 @@ jobs:
       - name: Build the app and installers
         working-directory: app
         run: npx tauri build
+      - name: Smoke test (the app starts and stays up)
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath app/src-tauri/target/release/lbl-raid-attendance.exe -PassThru
+          Start-Sleep -Seconds 12
+          if ($p.HasExited) { Write-Error "The app exited at start (code $($p.ExitCode))"; exit 1 }
+          Write-Host "Running after 12 s: $($p.MainWindowTitle)"
+          Stop-Process -Id $p.Id -Force
       - name: Collect
         shell: pwsh
         run: |

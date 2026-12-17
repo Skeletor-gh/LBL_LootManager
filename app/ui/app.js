@@ -95,7 +95,7 @@ function renderStandings() {
   $("standingsEmpty").hidden = !!nights.length;
   const avg = list.length ? Math.round(list.reduce((s, p) => s + p.pct, 0) / list.length) : 0;
   const lastN = nights.at(-1);
-  const lastCount = lastN ? Object.values(lastN.rows).filter((r) => r.status === "attended").length : 0;
+  const lastCount = lastN ? Object.entries(lastN.rows).filter(([n, r]) => r.status === "attended" && !(db.characters[C.charKey(n)] || {}).pug).length : 0;
   $("figs").innerHTML = [[nights.length, "nights in the window"], [`${avg}%`, "average attendance"], [list.filter((p) => p.pct >= 90).length, "players at 90% or more"], [lastN ? lastCount : "–", lastN ? `attended ${lastN.raid}, ${fmtDay(lastN.date)}` : "no nights yet"]]
     .map(([b, s]) => `<div class="fig"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
   const sorters = { pct: (a, b) => b.pct - a.pct || a.name.localeCompare(b.name), name: (a, b) => a.name.localeCompare(b.name), rank: (a, b) => (a.rankIndex ?? 99) - (b.rankIndex ?? 99) || a.name.localeCompare(b.name), late: (a, b) => b.late - a.late || a.name.localeCompare(b.name) };
