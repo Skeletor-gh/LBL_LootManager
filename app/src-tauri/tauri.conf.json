@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "LBL Raid Attendance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "identifier": "com.lowbatterylounge.raidattendance",
   "build": {
     "frontendDist": "../ui"
@@ -24,12 +24,15 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis", "msi"],
-    "publisher": "Low Battery Lounge",
+    "targets": [
+      "nsis",
+      "msi"
+    ],
+    "publisher": "Skeletor",
     "category": "Utility",
-    "shortDescription": "Raid attendance for the Low Battery Lounge",
-    "longDescription": "Imports Attendwise attendance and Gargul loot exports, links characters to players, and prepares the guild's online sheet and Discord posts.",
-    "copyright": "MIT",
+    "shortDescription": "Raid attendance for the Low Battery Lounge (WoW: Forever, PvE Europe, Alliance)",
+    "longDescription": "The Low Battery Lounge's raid attendance tracker (WoW: Forever, PvE Europe, Alliance guild). Imports Attendwise attendance and Gargul loot exports, links characters to players, and prepares the guild's online sheet and Discord posts. By Skeletor, MIT.",
+    "copyright": "Copyright © 2026 Skeletor. MIT licence.",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
@@ -38,8 +41,12 @@
       "icons/icon.png"
     ],
     "windows": {
-      "webviewInstallMode": { "type": "downloadBootstrapper" },
-      "nsis": { "installMode": "currentUser" }
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
     }
   }
 }

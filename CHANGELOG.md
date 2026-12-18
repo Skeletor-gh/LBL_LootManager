@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 · 18 Dec 2026
+
+- Identity: the Low Battery Lounge, a WoW: Forever PvE Europe Alliance guild, named in the app's
+  sidebar, its new About card (Settings), the installer and the online sheet.
+- Authorship made consistent with the licence: by Skeletor, Copyright © 2026 Skeletor, MIT (the
+  installer had named the guild as publisher and "MIT" as the copyright).
+- Sample data: Gargul roll types MS and OS only.
+
 ## 1.0.0 · 17 Dec 2026 · LBL Raid Attendance
 
 The loot manager is scrapped; the repository is now the attendance tracker.

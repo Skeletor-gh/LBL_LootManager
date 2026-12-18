@@ -9,7 +9,7 @@
 </head>
 <body>
 <aside class="side">
-  <div class="brand"><img src="teacup.png" alt=""><div><b>Low Battery Lounge</b><span>Raid attendance</span></div></div>
+  <div class="brand"><img src="teacup.png" alt=""><div><b>Low Battery Lounge</b><span>Raid attendance</span><small class="realm">WoW: Forever · PvE · Europe · Alliance</small></div></div>
   <nav id="nav" aria-label="Screens">
     <button data-view="standings">Standings</button>
     <button data-view="sheet">Sheet</button>
@@ -133,6 +133,11 @@
     <label>Discord webhook (optional) <input name="webhook" placeholder="https://discord.com/api/webhooks/…" autocomplete="off"><small>Discord › channel settings › Integrations › Webhooks › New webhook › Copy URL. Keep it private: anyone with it can post there.</small></label>
     <div class="row"><button class="primary">Save settings</button><button type="button" id="testHook">Send a test message</button><span id="settingsStatus" class="hint" role="status"></span></div>
   </form>
+  <article class="card about">
+    <h2>About</h2>
+    <p><b>LBL Raid Attendance</b> <span id="version">1.0.1</span>, the raid attendance tracker of the <b>Low Battery Lounge</b>, a WoW: Forever · PvE · Europe · Alliance guild. Reads attendance from Attendwise and loot from Gargul.</p>
+    <p class="hint">By Skeletor · MIT licence · Copyright © 2026 Skeletor</p>
+  </article>
 </section>
 
 </main>

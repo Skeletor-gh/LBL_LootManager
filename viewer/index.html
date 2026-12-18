@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Low Battery Lounge raid attendance</title>
-<meta name="claude:search" content="A guild raid attendance sheet for a World of Warcraft raiding guild. The home view ranks every member by attendance percentage over the last weeks with bench, partial, late and early-leaver counts; a sheet view shows each night as coloured cells; each raid night lists who attended, sat on the bench or came partly, and the loot handed out. Warm tavern styling in walnut, gold and navy, like a lounge's attendance ledger or a guild roll call.">
+<meta name="claude:search" content="The raid attendance sheet of an Alliance raiding guild on a European PvE realm of World of Warcraft: Forever. The home view ranks every member by attendance percentage over the last weeks with bench, partial, late and early-leaver counts; a sheet view shows each night as coloured cells; each raid night lists who attended, sat on the bench or came partly, and the loot handed out. Warm tavern styling in walnut, gold and navy, like a lounge's attendance ledger or a guild roll call.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@ nav.tabs a:focus-visible{outline:3px solid var(--leaf);outline-offset:-3px}
     <img class="crest" src="crest.webp" alt="Low Battery Lounge crest: a steaming teacup with the Alliance lion on a wooden sign wreathed in ivy">
     <div>
       <h1 id="guild">Low Battery Lounge</h1>
-      <p>Raid attendance · <span id="updated"></span></p>
+      <p>WoW: Forever · PvE · Europe · Alliance · raid attendance · <span id="updated"></span></p>
     </div>
     <nav class="tabs" aria-label="Views">
       <a href="#standings" id="tab-standings">Standings</a>
@@ -273,7 +273,7 @@ function use(d){
   const S=d.settings||{},w=S.weeks??8;
   fillSel($("weeks"),WEEKS,w);fillSel($("sweeks"),WEEKS,w);fillSel($("raid"),raidsList(),"");fillSel($("sraid"),raidsList(),"");
   $("note").textContent=(d.sample?"Sample data for the prototype: invented players and nights. ":"")+`Attendance counts attended nights${S.benchCounts!==false?" and the bench":""}, ${S.countFrom==="first"?"from each player's first night":"over every night in the window"}. PUGs are left out.`;
-  $("foot").textContent=`From Attendwise (attendance) and Gargul (loot), through the officers' LBL Raid Attendance app.`;
+  $("foot").textContent=`The Low Battery Lounge, a WoW: Forever PvE Europe Alliance guild. Attendance from Attendwise, loot from Gargul, kept with LBL Raid Attendance by Skeletor (MIT).`;
   route();
 }
 $("weeks").onchange=$("raid").onchange=renderStandings;$("q").oninput=renderStandings;

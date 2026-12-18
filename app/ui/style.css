@@ -23,7 +23,8 @@ a{color:var(--navy)}
 
 .side{background:linear-gradient(180deg,#4a2e18,#2e1c0f);color:#f1dfba;display:flex;flex-direction:column;padding:16px 12px;border-right:3px solid var(--leaf);height:100vh;position:sticky;top:0}
 .brand{display:flex;gap:10px;align-items:center;margin-bottom:18px}.brand img{width:52px;height:52px}
-.brand b{display:block;color:#f3cf7e;font:700 15px/1.2 Georgia,serif}.brand span{font-size:13px;color:#d9c39b}
+.brand b{display:block;color:#f3cf7e;font:700 15px/1.2 Georgia,serif}.brand span{display:block;font-size:13px;color:#d9c39b}.brand .realm{display:block;font-size:11px;color:#bfa57d;line-height:1.3;margin-top:2px}
+.about{max-width:620px;margin-top:22px}
 #nav{display:flex;flex-direction:column;gap:3px}
 #nav button{background:transparent;border:0;color:#f1dfba;text-align:left;font-weight:600;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
 #nav button:hover{background:#ffffff14}#nav button[aria-current=page]{background:var(--bg);color:var(--ink)}

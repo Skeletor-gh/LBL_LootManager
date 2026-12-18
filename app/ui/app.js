@@ -372,4 +372,5 @@ $("testHook").onclick = () => {
 // ------------------------------------------------------------------------------------------------- start
 
 await load();
+if (T && T.app && T.app.getVersion) T.app.getVersion().then((v) => { $("version").textContent = v; }).catch(() => {});
 go("standings");

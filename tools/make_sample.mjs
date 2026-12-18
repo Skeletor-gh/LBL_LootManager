@@ -77,7 +77,7 @@ for (const [date, raid, bosses] of NIGHTS) {
       const winner = i === 3 && rnd() < 0.5 ? "_disenchanted" : pick(people.filter((p) => !PUGS.some((q) => q[0] === p[0])))[0] + "-Forever";
       gargul.push({ checksum: `c${date.replace(/-/g, "")}${i}0000000000`.slice(0, 20), timestamp: ts, itemID: it[0],
         itemLink: `|cffa335ee|Hitem:${it[0]}::::::::60:::::|h[${it[1]}]|h|r`, awardedTo: winner, awardedBy: "Brannoc-Forever",
-        OS: rnd() < 0.2, SR: false, received: true, winningRollType: pick(["MS", "MS", "OS", "+1"]) });
+        OS: rnd() < 0.2, SR: false, received: true, winningRollType: pick(["MS", "MS", "OS"]) });
       ts += 60 + Math.floor(rnd() * 120);
     }
   }

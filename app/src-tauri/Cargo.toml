@@ -1,7 +1,8 @@
 [package]
 name = "lbl-raid-attendance"
-version = "1.0.0"
-description = "LBL Raid Attendance: the Low Battery Lounge's raid attendance tracker"
+version = "1.0.1"
+description = "LBL Raid Attendance: the raid attendance tracker of the Low Battery Lounge (WoW: Forever, PvE Europe, Alliance)"
+authors = ["Skeletor"]
 edition = "2021"
 license = "MIT"
 

@@ -2,7 +2,7 @@
 
 # LBL Raid Attendance
 
-*Raid attendance for the Low Battery Lounge on World of Warcraft: Forever.*
+*Raid attendance for the Low Battery Lounge, a World of Warcraft: Forever PvE Europe Alliance guild.*
 
 A Windows app that keeps the guild's attendance from the addons you already run, and an online sheet
 anyone with the link can check.
@@ -67,4 +67,4 @@ GitHub Actions builds the Windows app on every push to `main`.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). The crest and icons are the Low Battery Lounge's own, for guild use.
+By Skeletor. MIT, see [LICENSE](LICENSE). The crest and icons are the Low Battery Lounge's own, for guild use.
